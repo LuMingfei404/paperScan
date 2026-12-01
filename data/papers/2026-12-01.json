@@ -1,0 +1,798 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T20:46:23+08:00",
+  "schema_version": 1,
+  "total": 40,
+  "papers": [
+    {
+      "arxiv_id": "2611.41910v1",
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "title_zh": "SelfGuard：面向多模态越狱检测的自监督偏差建模",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Chenchen Jing",
+        "Hongli Guo",
+        "Huarong Jia",
+        "Tianwei Bai",
+        "Che Sun",
+        "Yang Liu",
+        "Chunhua Shen"
+      ],
+      "published": "2026-11-30T18:59:51Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41910v1",
+      "abstract": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbreak detection as self-supervised deviation modeling and learn generalizable deviation signals from benign data only. We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured violations via controlled pseudo-harmful deviations. SelfGuard synthesizes pseudo-harmful samples via controlled transformations that target three signature cues, cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It then learns complementary deviation statistics through multi-task self-supervised learning, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. At inference, SelfGuard performs multi-view deviation estimation by aggregating task-specific deviation scores to identify departures from benign multi-modal regularities. Extensive experiments on various benchmarks show the effectiveness of our method. The code is available at https://github.com/jingchenchen/SelfGuard.",
+      "summary": "提出只用正常数据学习的自监督框架，通过识别跨模态语义不一致等偏差来检测多模态越狱攻击，可用于开发大模型安全防护应用。"
+    },
+    {
+      "arxiv_id": "2611.41909v1",
+      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+      "title_zh": "语义驱动：展开语义演化以实现流式交互视频生成",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Xu He",
+        "Runqi Wang",
+        "Hejia Chen",
+        "Jiaming Zhang",
+        "Haoxian Zhang",
+        "Songlin Tang",
+        "Changyuan Zheng",
+        "Yifan Xu",
+        "Minghong Cai",
+        "Liyang Chen",
+        "Yiran Qiao",
+        "Pengfei Wan"
+      ],
+      "published": "2026-11-30T18:59:50Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41909v1",
+      "abstract": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we construct EventVid, an event-centric dataset comprising 2.5M single-event and 245K multi-event videos with fine-grained annotations. Experiments demonstrate superior semantic coherence, instruction following, and visual quality over existing streaming approaches.",
+      "summary": "提出语义驱动框架，通过语言模型预测视觉语义并引导扩散渲染，解决流式交互视频生成中事件过渡生硬和重复问题，可用于开发用户实时指令引导的动态视频生成应用。"
+    },
+    {
+      "arxiv_id": "2611.41908v1",
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "title_zh": "RoboPSer：通过引导式模型到策略精炼实现可靠且多样的机器人转笔",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Xueyi Liu",
+        "Haozhe Cui",
+        "Xizhe Feng",
+        "He Wang",
+        "Li Yi"
+      ],
+      "published": "2026-11-30T18:59:48Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41908v1",
+      "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured action representation for learning coordinated residual sequences through real-world reinforcement learning. This enables direct real-world optimization without further dynamics-model refinement. Across six dynamic and four slower tasks on two hand embodiments, mean success rises from 0% to 98% over 50 trials per task (all $\\geq 90\\%$, nine $\\geq 96\\%$, six 100%). Sustained rotation exceeds 20 minutes on selected tasks and 30 minutes ($268π$ radians) beyond pen spinning. Selected policies partially generalize zero-shot to new objects; 250-500 additional real-world rollouts yield 96-100% success on seven variants and 16+ minutes of continuous rotation on an eighth. These results suggest a practical sim-to-real path from zero success under direct transfer to reliable real-world execution of c",
+      "summary": "提出三阶段框架，让仿真训练的机器人在真实世界中从零成功率学会十种转笔任务，成功率提升至98%，可用于开发灵巧手高速操作应用。"
+    },
+    {
+      "arxiv_id": "2611.41907v1",
+      "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
+      "title_zh": "DiffRAC：基于视频扩散运动先验的重复动作计数",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Junyuan Xiao",
+        "Guangmo Yi",
+        "Jingqi Tian",
+        "Cheng Chen",
+        "Lionel Z. Wang",
+        "Wenming Yang",
+        "Xinjie Li"
+      ],
+      "published": "2026-11-30T18:59:38Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41907v1",
+      "abstract": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that video diffusion models, which must capture how content evolves across frames in order to generate coherent motion, provide a better source of cross-frame relations. We present DiffRAC, which uses a Wan video diffusion transformer, adapted with LoRA and then frozen, as the motion encoder of a counting model. For each video window, DiffRAC reads the query--key attention affinities between time steps of the input clip from several denoiser layers and averages them along temporal lags. Regularly spaced lag responses, summarized by learned lag features, a periodogram, and period templates, yield a posterior over the cycle length. Conditioned on this posterior, a query-based decoder predicts whether the window is repeating (activity) and how fast it repeats (frequency); their product is a local counting rate. Rates from overlapping windows are averaged on the original timeline by coverage normalization, integrated into a count, and calibrated, and an optional evidence-gated refinement step can further update the count. DiffRAC reaches 74.3% off-by-one accuracy (OBO) on RepCount-A and 87.6% on UCFRep. Trained only on RepCount-A, it transfers to UCFRep and Countix with 82.4% and 73.9% OBO.",
+      "summary": "利用视频扩散模型捕捉帧间运动关系来识别完整动作周期，可开发更准确的健身锻炼等重复动作自动计数应用。"
+    },
+    {
+      "arxiv_id": "2611.41906v1",
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "title_zh": "Muon何时以及为何胜出：与SGD的复杂度理论分离",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "math.OC",
+        "stat.ML"
+      ],
+      "authors": [
+        "Hongyi Tao",
+        "Dingzhi Yu",
+        "Difan Zou",
+        "Lijun Zhang"
+      ],
+      "published": "2026-11-30T18:59:37Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41906v1",
+      "abstract": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement. We show that a strict complexity separation emerges once the optimization framework aligns with the matrix structure of neural network parameters. Specifically, we study smooth matrix optimization under the operator norm, measure stationarity via the nuclear norm, and bound the covariance of stochastic gradient noise by a positive semidefinite matrix $Σ^2$. Under this formulation, we establish matching upper and lower complexity bounds for Muon without explicit dimension factors. By contrast, we prove matching upper and lower bounds for both vanilla SGD and SGD with momentum (SGDM), showing that Euclidean updates inevitably suffer dimension penalties. In particular, SGD and SGDM incur an order-$m$ slowdown in the deterministic term and an order-$mχ(Σ)$ slowdown in the stochastic term, where $m$ is the smaller matrix dimension and $χ(Σ)=m\\|Σ\\|_F^2/\\|Σ\\|_*^2\\in[1,m]$ characterizes the spectral concentration of the gradient noise. Consequently, Muon achieves a provable complexity speedup over SGD and SGDM ranging from $Θ(m)$ under isotropic noise to $Θ(m^2)$ under spectrally concentrated noise. Extensive experiments across CNNs and LLMs up to 7B scale confirm that LLM layers exhibit strong spectral noise concentration, where Muon substantially accelerates pretraining, whereas CNN layers remain nearly isotropic, where the performance gap indeed vanishes. Together, we provide a rigorous the",
+      "summary": "论文证明在矩阵结构优化框架下Muon比SGD具有可证的复杂度优势，可用于加速大语言模型预训练。"
+    },
+    {
+      "arxiv_id": "2611.41905v1",
+      "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+      "title_zh": "Scaffold3D：面向多视图三维重建的SfM条件点图预测",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Frano Rajič",
+        "Yutong Chen",
+        "Haofei Xu",
+        "Zador Pataki",
+        "Marc Pollefeys",
+        "Siyu Tang"
+      ],
+      "published": "2026-11-30T18:59:36Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41905v1",
+      "abstract": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence filtering and optimization. To propagate this globally consistent SfM scaffold into dense geometry, we introduce Scaffold3D, an SfM-conditioned reconstruction framework that injects image patch-aligned SfM point tokens into a pairwise feed-forward pointmap predictor. Our approach preserves image-token reasoning while using explicit SfM structure to condition dense prediction. Because Scaffold3D predicts pairwise pointmaps in local frames, we fuse them with global alignment and an SfM anchoring term. Scaffold3D achieves stronger overall performance than feed-forward reconstruction models, point-token propagation, depth-completion baselines, and recent geometry-conditioned models on standard benchmarks (ScanNet++, ETH3D, and Tanks&Temples) and out-of-domain MV-dVRK, and is competitive on 4D-DRESS. On standard benchmarks, gains over point-token propagation are especially clear in low- and no-overlap regions. Our pipeline, built around a two-view SfM-conditioned pointmap predictor, outperforms several off-the-shelf multi-view geometry-conditioned baselines. Together, these results establish SfM-scaffold conditioning as a practical interface between learned pointmap prediction and classical geometric optimization. Project page available at https://ethz-vlg.github.io/scaffold3d.",
+      "summary": "提出一种用运动恢复结构（SfM）结果引导前馈点图预测的方法，提升多视图三维重建的精度与跨视图一致性，可用于快速鲁棒的三维建模应用。"
+    },
+    {
+      "arxiv_id": "2611.41904v1",
+      "title": "DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image",
+      "title_zh": "DesignOrbit：从单张图像探索设计在真实环境中的未知视角",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "I-Ting Tsai",
+        "Abe Davis",
+        "Bharath Hariharan"
+      ],
+      "published": "2026-11-30T18:59:31Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41904v1",
+      "abstract": "Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pre-visualizations of a design concept rendered in the context of its intended environment from different views. However, the objectives of architectural visualization (ArchVis) are more specific than those used to train video models. As a result, current video models fall short on multiple fronts for ArchVis applications in practice. In this paper, we start by identifying requirements for useful ArchVis outputs, then develop a novel training pipeline based on those requirements, which we use to train DesignOrbit, a model for generating $360^\\circ$ orbital videos of building rendered in-context with an intended environment based on inputs that are well-suited for the iterative design processes used by real architects. DesignOrbit generates videos revealing unseen sides with consistent geometry, completing $360^\\circ$ orbits over 3 times as often as the strongest baseline in SfM-based evaluations of the identified geometric requirements, and in a user study with real architects we find a preference for DesignOrbit over baseline models in >90% of comparisons.",
+      "summary": "提出一种从单张图生成建筑360度环绕视频的方法，能保持几何一致地展示设计在真实环境中的各个侧面，可用于建筑方案快速预可视化。"
+    },
+    {
+      "arxiv_id": "2611.41903v1",
+      "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+      "title_zh": "LoopCA：循环计算与相机-动作对齐控制的联合具身4D世界建模",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Shu Han",
+        "Bohan Li",
+        "Shuaiwei Wang",
+        "Gen Li",
+        "Hangyu Li",
+        "Yu Dong",
+        "Ji Wu",
+        "Hao Zhao",
+        "Xiaopeng Li"
+      ],
+      "published": "2026-11-30T18:59:29Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41903v1",
+      "abstract": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and data generation. Video diffusion Transformers have become the mainstream backbone for such models, but face two challenges in robotics. First, joint appearance-geometry generation increases both parameters and latency with depth, making deployment on robots costly. Second, generalized camera-action control remains challenging, as actions and cameras are heterogeneous modalities lacking unified alignment. We present LoopCA, a looped dual-stream diffusion Transformer for efficient and accurate 4D world modeling under generalized camera-action control. LoopCA jointly generates RGB videos and pointmaps through dual streams that share a backbone, using stop-gradient laterals to pass RGB context to geometry. A looped core with logical-depth-specific conditioning and multi-exit supervision reduces backbone parameters and enables adjustable inference depth for lower latency. We render camera parameters and robot motion onto a shared pixel grid as per-pixel Plücker ray fields and Rendering-Aligned Action Fields (RAAFs), aligning camera and action conditions. On a camera-diverse RoboTwin benchmark, LoopCA achieves 27.91 dB PSNR and 3.67 cm 3D point error while reducing parameters by 35.7% relative to the non-looped baseline. Furthermore, two-loop inference reduces latency by 25.7% with only a 0.15 dB PSNR drop, and augmenting policies with LoopCA-generated views raises manipulation success by 61.8 percentage points. These results establish LoopCA as an efficient, accurate, and controllable 4D world model for robotics.",
+      "summary": "提出一种高效的具身4D世界模型，能同时预测画面和三维几何并统一控制相机与动作，可用于机器人策略训练和数据生成。"
+    },
+    {
+      "arxiv_id": "2611.41901v1",
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "title_zh": "EnvOpt：面向智能体后训练的环境闭环优化",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Zisu Huang",
+        "Zicong Zhang",
+        "Jingwen Xu",
+        "Rui Wang",
+        "Yifan Yang",
+        "Muzhao Tian",
+        "Xuemei Gao",
+        "Qi Dai",
+        "Bei Liu",
+        "Kai Qiu",
+        "Dongdong Chen",
+        "Xiaoqing Zheng"
+      ],
+      "published": "2026-11-30T18:59:23Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41901v1",
+      "abstract": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce \\method{}, a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize training targets as executable environments, and target-conditioned context refinement to facilitate accumulated feedback utilization. This turns environment generation from a sequence of isolated attempts into a closed-loop data improvement process that adapts as the target model changes. Extensive experiments on $τ^2$-Bench, BFCL-v4, and AppWorld show that \\method{} yields substantial improvements in the target model's performance, while the vanilla agent baseline shows no consistent improvement trend.",
+      "summary": "针对工具型智能体训练数据难以持续改进的问题，提出把环境生成变成闭环优化流程的框架，可用于开发更可靠的工具调用智能体训练系统。"
+    },
+    {
+      "arxiv_id": "2611.41894v1",
+      "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+      "title_zh": "单纯复形神经网络中的霍奇谱集中现象",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Iris Liao",
+        "Maximilian Krahn",
+        "Emre Ulusoy",
+        "Lennart Bastian",
+        "Tolga Birdal"
+      ],
+      "published": "2026-11-30T18:55:24Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41894v1",
+      "abstract": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that characterizes these dynamics through the Hodge decomposition: rather than a single energy, as used for over-smoothing and -sharpening in graph neural networks, we track the feature-normalized lower and upper Hodge Rayleigh quotients separately. This decouples spectral concentration from changes in feature magnitude and retains information about the gradient and curl subspaces, allowing us to distinguish three forms of spectral concentration: harmonic-dominant, gradient-dominant, and curl-dominant dynamics. For linear simplicial convolutions with independent, symmetric weights, we first show that the dynamics are a gradient flow of a learnable energy and derive three competing growth rates associated with the harmonic and highest-frequency gradient and curl eigenspaces, then show that these rates determine the asymptotic regime for almost every input. We further bound how far each Rayleigh quotient is from its predicted limit at any finite depth, extend this bound to elementwise nonlinearities such as tanh under certain conditions, and show that the results hold at every simplicial rank. Computed from the learned weights and Hodge frequencies, these rates provide a post-training diagnostic of which eigenspace the normalized features concentrate in. We instantiate our framework with normalized propagation choices, including an adjacency-like form that recovers graph convolution at rank zero. Finally, experiments on synthetic edge classification, ocean-drifter trajectory prediction, and additional real-world datasets with nonlinear flows and other simplicial architectures vali",
+      "summary": "该研究揭示了单纯复形神经网络中特征传播会分别向调和、梯度或旋度子空间集中，并据此提出一种训练后诊断方法，可用于开发更稳定的高阶拓扑深度学习模型。"
+    },
+    {
+      "arxiv_id": "2611.41893v1",
+      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "title_zh": "FlowSplat：利用归一化流为稀疏视角重建进行全局高斯分配",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "authors": [
+        "Guy Levy",
+        "Dana Cohen-Bar",
+        "Dor Verbin",
+        "Or Patashnik",
+        "Daniel Cohen-Or"
+      ],
+      "published": "2026-11-30T18:55:21Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41893v1",
+      "abstract": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global optimization problem. Per-scene optimization techniques typically address this through heuristics for initialization, densification, and pruning. In feed-forward reconstruction, where these heuristics are difficult to apply, primitive allocation often relies on pixel-aligned prediction or decoders with learned queries that have fixed budgets. We introduce FlowSplat, a feed-forward scene reconstruction model that learns to predict a global primitive allocation by modeling a scene-conditioned continuous distribution over 3D space. We represent this distribution using normalizing flows, trained end-to-end from rendering losses without direct 3D supervision. By sampling primitive positions from a continuous distribution, FlowSplat decouples the primitive count from the model architecture, allowing a single model to operate across a wide range of inference-time sampling budgets. FlowSplat achieves state-of-the-art reconstruction quality with fewer primitives than prior methods, and further improves with larger primitive counts at inference time, without additional training.",
+      "summary": "提出一种前馈三维重建模型，用归一化流学习场景的全局高斯点分布，无需三维监督即可在稀疏视角下用更少高斯点实现高质量重建，可用于快速生成可实时渲染的三维场景。"
+    },
+    {
+      "arxiv_id": "2611.41888v1",
+      "title": "The Emergence of Action Spaces in Reinforcement Learning",
+      "title_zh": "强化学习中动作空间的涌现",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "authors": [
+        "Dengzhe Hou",
+        "Fangzhou Lin",
+        "Xueying Zhan",
+        "Kazunori D Yamada"
+      ],
+      "published": "2026-11-30T18:54:08Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41888v1",
+      "abstract": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent neural network generates byte sequences, and a shared decoder converts them into values. The environment determines whether it can execute each value. We used the same YamRL configuration and the same reinforcement learning algorithm in three tasks that required an integer command, a two-component control signal, and a floating-point force, respectively. We trained on each task separately and solved all three tasks. These results show that a common initial mechanism can acquire effective actions of different types and dimensions through interaction with the environment.",
+      "summary": "提出一种让智能体在与环境交互中自动学会生成不同类型和维度动作的通用方法，可用于开发适应多种控制任务的强化学习系统。"
+    },
+    {
+      "arxiv_id": "2611.41887v1",
+      "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+      "title_zh": "整数规划、聚类与学习算法中数据驱动配置的计算复杂性",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Dravyansh Sharma"
+      ],
+      "published": "2026-11-30T18:53:45Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41887v1",
+      "abstract": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer programming, clustering, and learning algorithms. For one rank-one Chvátal-Gomory cut, choosing shared multipliers across integer programs is NP-complete and exhibits constant-additive approximation hardness. Choosing a power-mean linkage exponent that realizes a prescribed root split (target 2-cluster) is NP-hard. Tuning one scalar Lasso penalty to achieve zero standard squared validation error on a compact interval bounded away from zero is NP-complete. We establish NP-hardness of constant-step-size gradient-descent ERM on piecewise-quadratic objectives and statistical capacity lower bounds for step sizes, schedules, and initialization. We complement our worst-case hardness results with some positive results under smoothed analysis. Independent Gaussian design perturbations yield polynomial expected Lasso path length, we obtain sharper bounds than Li and Singer. In power-mean linkage clustering, independent bounded-density distances yield polynomial expected number of distinct cluster trees and oracle-efficient ERM. Conversely, an enhanced aggregated-CG construction remains hard under independently perturbed nonzero coefficients.",
+      "summary": "论文研究了为整数规划、聚类和学习算法自动选择配置参数本身有多难，多数情况属于NP难问题，但可用于开发更可靠的算法调参工具和评估调参难度的理论依据。"
+    },
+    {
+      "arxiv_id": "2611.41885v1",
+      "title": "Control Barrier Function Synthesis for Differential-Algebraic Systems",
+      "title_zh": "微分代数系统的控制屏障函数综合",
+      "categories": [
+        "eess.SY",
+        "cs.RO"
+      ],
+      "authors": [
+        "Hongchao Zhang",
+        "Mohamad H. Kazma",
+        "Ben Wooding",
+        "Meiyi Ma",
+        "Taylor T. Johnson",
+        "Ahmad F. Taha"
+      ],
+      "published": "2026-11-30T18:52:54Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41885v1",
+      "abstract": "Control barrier certificates (CBCs) have been extensively studied for ordinary differential equation (ODE) systems, but their synthesis for differential-algebraic equation (DAE) systems has remained an open problem. This paper presents the first CBC synthesis framework for DAE systems, addressing safety for both index-1 and higher-index systems. We transform DAE-CBF synthesis into ODE-CBF synthesis with additional compatibility constraints and develop an alternating synthesis framework. We propose an anchored sum-of-squares (SOS) formulation that guarantees geometric correctness on the constraint manifold by construction. This formulation reduces verification to feasibility certification and enables lifting back to the full DAE state space. The approach is validated on a 24-dimensional three-link manipulator, demonstrating safe operation under algebraic constraints.",
+      "summary": "提出首个面向微分代数系统的控制屏障函数综合框架，可将安全约束转化为可求解的优化问题，用于开发受代数约束的机器人等系统的安全控制应用。"
+    },
+    {
+      "arxiv_id": "2611.41884v1",
+      "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+      "title_zh": "QFrBLiMa：魁北克法语区域语言标记基准",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Nasma Chaoui",
+        "Richard Khoury"
+      ],
+      "published": "2026-11-30T18:52:48Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41884v1",
+      "abstract": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition of documented regional associations of linguistic markers in Quebec French and Metropolitan French. Grounded in the Grand dictionnaire terminologique, it comprises 1,205 sentence pairs covering 241 linguistic markers across 12 thematic categories. We evaluate two widely used classification strategies: zero-shot prompting of large language models (LLMs) and supervised fine-tuning of BERT-family classifiers. Our experiments involve eight LLMs and five encoders fine-tuned using a separate corpus of 938,484 labeled text samples. Under their respective evaluation protocols, Gemini achieves the highest LLM order-robust accuracy (93.53%), while CamemBERT achieves the highest encoder strict pairwise accuracy (72.45%). The two strategies exhibit complementary recognition patterns. Our analyses show that stronger preferences do not necessarily accompany higher accuracy, candidate order substantially affects several LLMs, and source-based classification transfers imperfectly to regional lexical recognition. Moreover, identifying the relevant variants does not guarantee correct regional attribution. These findings motivate dedicated contrastive evaluation of regional linguistic knowledge beyond general multilingual capabilities. The methodology can be adapted to other linguistic varieties. The benchmark, code, and experimental results are publicly available on GitHub, and the benchmark and five fine-tuned classifiers are available on Hugging Face.",
+      "summary": "该论文构建了一个魁北克法语与法国法语区域用语对比基准，可用来开发更准确识别地区语言差异的评测工具和分类器。"
+    },
+    {
+      "arxiv_id": "2611.41883v1",
+      "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+      "title_zh": "眼见为实：大语言模型智能体知道何时不该看吗？",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Donghua Zhang"
+      ],
+      "published": "2026-11-30T18:52:13Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41883v1",
+      "abstract": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays true, so reading can lock the fact it needs to change. The testbed has 60 audited worlds in three families and an exact solver. DeepSeek Flash rarely reads the trap record; Claude Haiku 5.5, GPT-6 Luna, Claude Sonnet 5.5 and GPT-4o-mini read it in a quarter to three quarters of episodes and lose success. The first three play optimally without the lock, still read the records they need, and after a trap read almost always give up the locked change or attempt it saying it will fail. A one-sentence reminder in the rule removes a third to a half of their trap reads; the same reminder on every record removes most, as much as notes naming what each record locks. These models can work out what a record locks but do so reliably only when reminded at each record. No intervention helps GPT-4o-mini. The effect persists under a reworded rule.",
+      "summary": "论文测试大模型智能体能否意识到读取记录会锁定未来要改的事实，并发现提醒可减少这类失误，可用于开发更谨慎的智能体决策系统。"
+    },
+    {
+      "arxiv_id": "2611.41880v1",
+      "title": "Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions",
+      "title_zh": "无状态修订后的远程MCP端点：兼容性与协议时代过渡",
+      "categories": [
+        "cs.CR",
+        "cs.NI",
+        "cs.SE"
+      ],
+      "authors": [
+        "Ziyuan Wang",
+        "Genliang Zhu",
+        "Xiaobo Chen",
+        "Chu Wang"
+      ],
+      "published": "2026-11-30T18:51:09Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41880v1",
+      "abstract": "We measure protocol-era behavior among registry-listed remote Model Context Protocol (MCP) endpoints after the 2026-07-28 stateless revision removed the initialization handshake. We probe a fixed random panel of 1,000 eligible Official MCP Registry entries on 2026-10-24 and 2026-11-24 with one modern server/discover request and one legacy initialize request, without credentials or tool invocation. We classify the evidence exposed by each selected endpoint as legacy-observed-only, dual-era, modern-observed-only, or era-unobservable. Among era-observable entries, the legacy-observed-only share is 0.797 in October and 0.729 in November; a domain-cluster sensitivity interval for the November entry-weighted share is [0.592, 0.824]. Of 422 entries that are legacy-observed-only in October and era-observable at both dates, 27 show an observed transition to dual-era evidence. This entry-level transition is concentrated: 16 occur under one domain, and 17 begin with an HTTP 401 response to modern discovery. A conservative sensitivity analysis restricted to the 386 eligible pairs with baseline-observable modern discovery yields 10 newly observed modern-interface transitions. The study estimates endpoint-response compatibility behavior, separating protocol-era visibility from release provenance. For clients seeking broad reach across the sampled population, the observed prevalence supports retaining legacy initialization fallback. An earlier preprint probed the same registry four weeks after the revision (Sunkavalli, 2026); both studies find legacy-observed-only behavior dominant. Data and code are public.",
+      "summary": "论文测量了MCP协议取消初始化握手后远程端点的兼容情况，发现多数端点仍只支持旧版握手，这能用来指导客户端保留旧版回退以兼容更多服务。"
+    },
+    {
+      "arxiv_id": "2611.41879v1",
+      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+      "title_zh": "智能体时代的视觉：迈向递归式自我改进",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Dong Chen",
+        "Shuai Ge",
+        "Yu Fu",
+        "Xiangyu Ren",
+        "Zhihao Zhang",
+        "Hao Wang",
+        "Changshuo Wang",
+        "Jiayi Ji",
+        "Henghui Ding",
+        "Shuting He"
+      ],
+      "published": "2026-11-30T18:51:01Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41879v1",
+      "abstract": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback. This paper provides a systematic overview of recent advances in these visual agents. We first conceptualize visual agents as systems in which one or more models operate within an associated agent harness. We then categorize mechanisms for improving agent capabilities by the depth of experience-driven change in these systems, distinguishing within-task adaptation, self-evolution, and recursive self-improvement (RSI). For each level, we review representative methods across visual understanding, generation, computer use, and embodied interaction, examining their sources of experience, targets of change, and underlying mechanisms. Relevant benchmarks and evaluation protocols are also summarized, providing a reference for evaluating visual agents across diverse tasks and settings. To support further research, resources are available at http://visual-agent-survey.github.io",
+      "summary": "本文系统梳理了视觉智能体如何借助图像、视频和交互反馈完成任务，并按经验驱动改进的深度分级归纳其能力提升机制，可用于开发能自我进化的视觉智能体应用。"
+    },
+    {
+      "arxiv_id": "2611.41874v1",
+      "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+      "title_zh": "Millie 2：在手机上以百万级上下文流式运行1770亿参数语言模型",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Ben Krause"
+      ],
+      "published": "2026-11-30T18:49:24Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41874v1",
+      "abstract": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates 14.1 tokens/s at short context and 9.9 tokens/s when answering a question about a million-token document. Millie 2 streams model weights by predicting which experts a layer will use and favoring experts whose weights are already in RAM. We propose Residency-Biased Attention (RBA) for streaming attention data. Millie 2 uses an earlier layer's state to score a compact index of the full history, giving a bonus to blocks whose keys and values are already in RAM. The model fetches missing blocks while earlier layers compute. The destination layer then computes attention with the per-token keys and values of its selected blocks. To recover model quality, we keep the compressed weights fixed and train their shared scales under the same expert-selection constraints used on the phone. The resulting model scores close to its parent across reasoning, coding, instruction-following, and agentic benchmarks. We also evaluate browser and Android agents with model inference on the phones. These methods make it practical to run a large language model at long context on a phone even when its compressed weights and attention history together far exceed the phone's RAM.",
+      "summary": "通过预测专家并优先使用已在内存中的权重来流式加载模型，让手机在12GB内存下运行1770亿参数大模型并处理百万级长文档，可用于开发手机端长上下文智能助手。"
+    },
+    {
+      "arxiv_id": "2611.41871v1",
+      "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+      "title_zh": "先感知后仿真：基于草图与视觉语言模型的多体仿真代码生成",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Tobias Möltner",
+        "Peter Manzl",
+        "Sebastian Weyrer",
+        "Michael Pieber"
+      ],
+      "published": "2026-11-30T18:48:37Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41871v1",
+      "abstract": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch conveys the same mechanical system compactly. This study investigates whether Vision Language Models (VLMs) can generate physically correct multibody simulation code directly from sketches of mechanical models. In an automated closed-loop benchmark, 23 parameterized mechanical models are rendered as annotated sketches, and every generated simulation model is verified against ground truth by executability, graph isomorphism, and parameter and trajectory agreement. Across 12 open-weight VLMs, a two-stage pipeline that first extracts a code-agnostic intermediate representation of the sketched mechanical model doubles the success rate of simulation code generation compared to direct code generation by the VLM (48.0% vs. 23.9%). With code generation held fixed by a single coder LLM, so that only perception varies, replacing the textual description with a sketch lowers success from 94.8% to 48.0%, and to 78.2% when the textual description accompanies the sketch. An ablation attributes the gain to pre-selecting the element types shown in the sketch. Error classification and robustness tests to scaling and rotation locate the remaining failures in reading the drawing rather than in code generation. The pipeline transfers to hand-drawn sketches. Turning an engineer's sketch directly into a verified dynamic simulation opens a route to automating model creation in computational mechanics.",
+      "summary": "研究让视觉语言模型直接从机械草图生成可验证的多体动力学仿真代码，先提取中间表示再写代码可将成功率翻倍，为计算力学中的模型自动创建开辟了新途径。"
+    },
+    {
+      "arxiv_id": "2611.41870v1",
+      "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+      "title_zh": "一次训练，迁移到哪？更好的对齐并不意味着更好的探针迁移",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.CR"
+      ],
+      "authors": [
+        "Engin Deniz Alpman",
+        "Hüseyin Oktay Altun"
+      ],
+      "published": "2026-11-30T18:48:34Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41870v1",
+      "abstract": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four families (Qwen, Gemma, Llama 3.1, OLMo 3; 30 directed pairs), probes mapped via a 600-sentence SQuAD Orthogonal Procrustes rotation retain 95%-99% of matched native above-chance AUROC on input-property tasks (hh-rlhf, XSTest, MATH-500) and fold into a single dot product with zero extra VRAM. Transfer degrades on behavioral sycophancy (where counter-bias drops reflect label disagreement), 4K indirect injection, and adaptive evasion. Two findings stand out. First, a zero-hyperparameter mean-shift (difference-of-means) probe transferred best on all four mechanism tasks and matched or beat source-CV L2-logistic regression. Second, better alignment does not mean better transfer: whitened rotations hurt transfer at $N = 600$, and Ridge, Kernel Ridge, and MLPs beat even Scaled Procrustes in $R^2$ and cosine yet trail in transfer at every $N$ up to 20,000. Multi-source averaging closes 38%-46% of remaining non-ceiling gaps without target labels, and held-out in-domain XSTest calibration yields 4.8% false alarms at 82% unsafe recall.",
+      "summary": "论文发现用一个模型训练的安全探针可通过无标签文本迁移到其他模型，并指出简单均值差探针迁移效果最好，可用于低成本跨模型安全监控。"
+    },
+    {
+      "arxiv_id": "2611.41869v1",
+      "title": "MExAS: Measuring Exhaustive Agentic Search",
+      "title_zh": "MExAS：衡量穷尽式智能体搜索",
+      "categories": [
+        "cs.AI",
+        "cs.IR"
+      ],
+      "authors": [
+        "Lyuxin David Zhang",
+        "Dan Roth",
+        "Tomer Wolfson"
+      ],
+      "published": "2026-11-30T18:48:23Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41869v1",
+      "abstract": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the problem of exhaustive search: identifying every relevant answer within a large-scale corpus. This setting is particularly important in high-stakes domains such as law and medicine, where failing to retrieve even a single relevant legal case or treatment option can have serious consequences. To address this gap, we introduce MExAS, a benchmark for systematically evaluating the exhaustive search capabilities of agents. MExAS introduces exhaustive search tasks over 10 corpora in fact-checking, programming, law, and medicine. Using MExAS, we evaluate the performance of frontier search agents built with the Codex and Claude Code harnesses. Our results show that all agents struggle on exhaustive search tasks, with the top performing Opus 5.5 reaching just 64.4% F1. Importantly, our analysis reveals misleading behavior, as Codex agents rarely acknowledge that their results may be incomplete even when reviewing less than 50% of the corpus. These findings underscore the limitations of existing agents in tackling exhaustive search tasks. Our codebase and data are publicly available at: https://huggingface.co/datasets/CogComp/MExAS",
+      "summary": "论文提出MExAS基准，用于系统评估智能体在大规模语料中找全所有相关答案的能力，可用来开发法律、医疗等高风险领域的查全型检索应用。"
+    },
+    {
+      "arxiv_id": "2611.41864v1",
+      "title": "It's Not Too Late to Boost Your Latents: Semantic-Aware Decoding for Latent Generative Models",
+      "title_zh": "为时未晚：面向潜在生成模型的语义感知解码",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Giorgos Petsangourakis",
+        "Giorgos Sfikas",
+        "Ioannis Kakogeorgiou"
+      ],
+      "published": "2026-11-30T18:46:25Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41864v1",
+      "abstract": "Latent diffusion models increasingly exploit semantic representations from vision foundation models to improve image generation. Yet models that jointly generate these representations alongside VAE latents discard them at decoding time, reconstructing images from the latents alone. We introduce semantic-aware decoding, which conditions the decoder on both representations while keeping the pretrained generator and latent space fixed. We further show that useful semantics need not be jointly generated: semantics extracted from a reconstruction and fed back to the semantic-aware decoder already improve generation, suggesting that conventional decoders do not fully exploit the information available in the latents. Building on this observation, we train a semantic projector that predicts semantics directly from the latents, extending semantic-aware decoding to models that generate only VAE latents without an additional reconstruction at inference. Experiments on ImageNet demonstrate improved generation across SiT, REPA, REG, ReDi, CoReDi, and REGLUE, spanning different model scales and both conditional and unconditional settings. Semantic conditioning reduces generation gFID by up to 16% over a strong latents-only transformer baseline. Our findings show that semantic representations can improve image synthesis even after sampling is complete. The code is available at https://github.com/giorgospets/semantic-aware-decoder.",
+      "summary": "论文提出一种语义感知解码方法，让解码器同时利用语义表示和潜在变量来提升图像生成质量，可用于改进各类潜在扩散模型的图像合成应用。"
+    },
+    {
+      "arxiv_id": "2611.41862v1",
+      "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+      "title_zh": "采样器回放：在可验证奖励强化学习中训练采样器而非训练器",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Milad Aghajohari",
+        "Kamran Chitsaz",
+        "Sarath Chandar",
+        "Alessandro Sordoni",
+        "Michael Noukhovitch",
+        "Aaron Courville"
+      ],
+      "published": "2026-11-30T18:45:22Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41862v1",
+      "abstract": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradient due to the sampler's off-policy rollouts. In this paper, we reframe the problem: we argue that RLVR should strive to \\emph{train the sampler}, since it is the sampler's performance at test time that we ultimately care about. Therefore, we view the trainer merely as a mechanism to get an approximation of the sampler's true gradient. We propose \\emph{Sampler Replay}, an algorithm that replays the sampler's hidden states, logits, and routing decisions in the trainer's forward pass to better approximate the sampler's gradient. Across tasks and model scales, we show that Sampler Replay stabilizes training under severe train-inference mismatch induced by quantization (weights, activations, KV cache), weight perturbation, and staleness, outperforming strong baselines. Furthermore, we show that Sampler Replay is a generalization of techniques that have been widely used in the literature to address TIM but that, so far, have been treated independently. Notably, we mathematically prove that Score Centering is a special case of Sampler Replay, where only the logits are replayed.",
+      "summary": "论文提出采样器回放方法，解决训练与推理不一致导致的强化学习性能下降问题，可用来开发更稳定的量化大模型训练系统。"
+    },
+    {
+      "arxiv_id": "2611.41856v1",
+      "title": "Security Fix Dynamics: the Case of the Linux Kernel",
+      "title_zh": "安全修复动态：以Linux内核为例",
+      "categories": [
+        "stat.ML",
+        "cs.CR",
+        "cs.LG",
+        "cs.SE"
+      ],
+      "authors": [
+        "Nicholas CL Beale"
+      ],
+      "published": "2026-11-30T18:42:30Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41856v1",
+      "abstract": "If AI destabilises cybersecurity, it is important to understand the dynamics of the processes by which vulnerabilities are detected and fixed. Using the history of the Linux kernel, this paper measures the size of fixes, the rate at which code of a given age is found to need fixing, and how that rate changed in 2026 as AI tools came into wide use. From 2018 to 2025 the process was stable. Fixes were small, and no larger for bugs that had taken years to find; the expected number of follow-up fixes rose with the size $s$ of a commit as $s^γ$ with $γ\\approx 0.7$; follow-ups accumulated in proportion to the logarithm of elapsed time; and the rate at which code of each age attracted fixes was nearly constant. From about the start of 2026 that rate rose for all code more than six months old, in earlier fixes and ordinary code alike, by a factor of about three within nine months after allowing for more complete recording. The rise was greatest for older code, and extended to the kernel's most scrutinised subsystems. A branching-process and queueing model shows that if this multiplier were sustained the five-year re-fix ratio would nearly double, to about 0.17, and remediation demand would be about two and a half times its historical level. The model also gives the conditions for the re-fix process to become self-perpetuating, and shows that demand becomes severe well before that point is reached.",
+      "summary": "论文用Linux内核历史数据量化漏洞修复规律，发现2026年AI工具普及后修复需求激增约三倍，可用来开发预测漏洞修复负担和评估AI对网络安全影响的应用。"
+    },
+    {
+      "arxiv_id": "2611.41851v1",
+      "title": "Intrinsic timescale placement shapes temporal computation and learning in recurrent networks",
+      "title_zh": "内在时间尺度布局塑造循环网络中的时间计算与学习",
+      "categories": [
+        "q-bio.NC",
+        "cs.LG"
+      ],
+      "authors": [
+        "Subati Abulikemu",
+        "John Suckling",
+        "Michail Mamalakis"
+      ],
+      "published": "2026-11-30T18:41:06Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41851v1",
+      "abstract": "Neural systems comprise units with varying intrinsic timescales, but how this heterogeneity contributes to temporal computation and interacts with recurrent dynamics is not fully resolved. We show that intrinsic heterogeneity provides a richer temporal basis for a readout; however, in our temporal tasks, recurrence can largely reduce this advantage as diverse effective dynamics emerge. By fixing the recurrent graph, its weights, and the set of intrinsic timescales while varying only their assignment across nodes, we find that placement systematically changes the effective temporal repertoire. While degree and strength effects are topology dependent, alignment with slow recurrent modes shows more consistent effects across the tested topology families, indicating slow recurrent structure as a more general organizing coordinate. These dynamical effects also influence function: under fixed recurrent connectivity, slow mode alignment improves temporal computation in the tested tasks and topology families, with generally larger benefits at greater temporal demand, and serves as an inductive bias when recurrence is trainable. Finally, we examine a corresponding association in human cortical activity. Empirical magnetoencephalography (MEG) activity timescales are positively associated with slow modes of the structural connectome, and their observed spatial ordering produces a broader effective temporal repertoire than spatially rotated alternatives when imposed as model time constants. Taken together, these results suggest that placement relative to slow recurrent structure is an organizing factor in how intrinsic timescale heterogeneity contributes to network dynamics, computation, and learning.",
+      "summary": "论文发现把不同内在时间尺度按慢循环模式分配到网络节点上，能增强网络的时间计算与学习能力，可用于开发更高效处理时序信息的类脑神经网络。"
+    },
+    {
+      "arxiv_id": "2611.41846v1",
+      "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+      "title_zh": "Harness²：用视觉语言模型构建机器人执行框架实现精细操作",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Zekai Li",
+        "Jiayi Yu",
+        "Jinlu Zhang",
+        "Leyao Wei",
+        "Xinze Liu",
+        "Zekun Qi",
+        "Yuxuan Wan",
+        "Luyang Niu",
+        "Sikai Liang",
+        "Ruixi Yu",
+        "Xuchuan Chen",
+        "Zhuo Cao"
+      ],
+      "published": "2026-11-30T18:39:03Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41846v1",
+      "abstract": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools, but what fine-grained tasks lack cannot be written: perception precise to the millimeter, and control fast and reliable enough for contact. These capabilities must be trained, and training them for each task is still human engineering. We present Harness$^2$, in which a coding agent takes over this engineering. In simulation, the agent builds the harness that a VLM deploys: it trains a visuomotor skill for each stage of the task that the VLM cannot control, and a visual localizer for each stage that it cannot perceive precisely. The skills learn from experts trained with reinforcement learning, and the agent is used off the shelf with a method note that is the same for every task. On eight fine-grained RoboDojo tasks, Harness$^2$ raises average success to 69.0% from 38.5% for the best previous performance per task; on a real dual-arm robot, without real-robot demonstrations, it outperforms a VLA trained on 100 real demonstrations per task on both insertion tasks.",
+      "summary": "让编程智能体自动为视觉语言模型训练精细操作所需的感知与控制技能，解决了精细操作中毫米级对准和稳定接触的难题，可用于开发更精准的机器人操作应用。"
+    },
+    {
+      "arxiv_id": "2611.41840v1",
+      "title": "ABD-TDA:Attention-Based Deep and Topological Feature Fusion for Histopathological Cancer Classification",
+      "title_zh": "ABD-TDA：基于注意力机制的深度与拓扑特征融合用于组织病理学癌症分类",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Faisal Ahmed"
+      ],
+      "published": "2026-11-30T18:36:36Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41840v1",
+      "abstract": "Accurate histopathological image classification remains challenging due to substantial morphological and structural variability across cancer types. While Vision Transformers (ViTs) capture global visual information through self-attention, they do not explicitly represent the topological organization of tissue structures. We propose ABD-TDA, a deep and topological feature fusion framework that combines transformer-based visual features with complementary topological descriptors. A pretrained ViT extracts a 768-dimensional visual representation, while a dedicated topological branch processes 1,200 Betti-0 and Betti-1 features derived from RGB and HSV color spaces. The resulting 64-dimensional topological representation is fused with the ViT features for classification. We evaluate ABD-TDA on the ICIAR2018 breast cancer and UT-Osteosarcoma bone cancer datasets, containing four and three classes, respectively. The framework achieves 94.10\\% and 96.54\\% accuracy, with macro-AUC scores of 99.42\\% and 99.65\\%, respectively. Ablation results show consistent improvements from feature fusion, increasing accuracy from 92.67\\% with ViT alone to 94.10\\% on ICIAR2018 and from 94.15\\% to 96.54\\% on UT-Osteosarcoma. These results demonstrate that topological descriptors provide complementary structural information to transformer-based visual features, leading to more discriminative representations for histopathological cancer classification.",
+      "summary": "提出一种融合视觉Transformer特征与拓扑特征的癌症病理图像分类方法，能更准确区分多种癌症类型，可用于开发辅助病理诊断的智能识别应用。"
+    },
+    {
+      "arxiv_id": "2611.41838v1",
+      "title": "Direction-Aware Kinematics-Conditioned Graph Hypernetwork for Human Trajectory Prediction",
+      "title_zh": "方向感知的运动学条件图超网络用于人体轨迹预测",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Amirreza M. Shebly",
+        "Mohammad Sarhangzadeh",
+        "Doruk Oner"
+      ],
+      "published": "2026-11-30T18:35:35Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41838v1",
+      "abstract": "Accurate human trajectory prediction requires modeling not only where pedestrians are, but also how they are moving relative to one another. Existing graph-based methods often rely on geometric proximity or learned attention, which can produce interaction structures weakly tied to physical motion cues. We propose a kinematics-conditioned graph hypernetwork for trajectory prediction, where inter-agent messages are generated from relative motion features such as velocity, alignment, directionality, and time-to-closest-approach. This allows the model to capture anisotropic and context-dependent interactions while maintaining sparse, motion-grounded connectivity. The proposed framework supports both deterministic and probabilistic prediction and reduces unnecessary message passing without sacrificing accuracy. Experiments on widely used trajectory prediction benchmarks show that our approach improves over representative graph-based baselines and remains competitive with stronger recent attention- and transformer-style models, while offering stable sparsification and lower computational overhead. Code will be made publicly available.",
+      "summary": "提出一种根据行人相对运动特征生成交互关系的图超网络，能更准预测行人轨迹，可用于自动驾驶和智能监控等场景。"
+    },
+    {
+      "arxiv_id": "2611.41836v1",
+      "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+      "title_zh": "探寻机器规范性：一种研究大语言模型规范性的方法",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.MA"
+      ],
+      "authors": [
+        "Stavros Anangou",
+        "Christoph Salge"
+      ],
+      "published": "2026-11-30T18:34:57Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41836v1",
+      "abstract": "As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence elections or pricing algorithms tacitly collude. Norms are a key ingredient for understanding and steering the emergent behaviour of AI and human-AI collectives, but existing definitions are poorly suited to the task. As Westra et al. (2024) argue for animals, prevailing definitions presuppose a human norm psychology, including shared intentionality and advanced belief attribution. Applied to AI, this framing restricts the search to norms produced by human-like cognition and misses norm-like processes that arise through different means. We propose a cognition-agnostic, behavioural definition that looks for norms in group-level regularities rather than individual psychological capacities. Following comparative work, a regularity is normative only if it is socially maintained; we operationalise social maintenance as three measurable properties: minimal social interaction (information flow), a stake, and the means to affect that stake. We add a multiple-equilibria criterion, under which different communities under similar conditions can converge on different stable regularities; this captures the arbitrariness characteristic of norms. The definition yields three tests that can be run on any multi-agent system. We apply them to two LLM case studies and argue that current research either seeks human-like psychology in LLMs or loads stakes into agents explicitly, and so cannot reveal the stakes LLMs bring with them. We propose a two-step approach that first detects normative regularities behaviourally and then investigates the mechanisms behind them, including emulated stakes inherited ",
+      "summary": "论文提出一种不依赖认知、只看群体行为规律的新定义，用来识别大语言模型群体中自发形成的规范，可帮助开发监测和引导AI群体行为的应用。"
+    },
+    {
+      "arxiv_id": "2611.41827v1",
+      "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+      "title_zh": "互惠世界模型：规划与想象的相互精炼",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Yifei Dong",
+        "Fengyi Wu",
+        "Yetong Sha",
+        "Lingdong Kong",
+        "Wei Chow",
+        "Qi Dai",
+        "Jiachen Li",
+        "Karen Leung",
+        "Zhi-Qi Cheng"
+      ],
+      "published": "2026-11-30T18:30:56Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41827v1",
+      "abstract": "World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds, preventing emerging visual evidence from revising that decision. To address this, we introduce the Reciprocal World Model (RecWM), which enables planning and imagination to refine each other within a rollout step. RecWM jointly generates reasoning, actions, and observations through masked discrete diffusion. To support reciprocal refinement, two-stage training first develops action-conditioned observation prediction and action inference from visual context, then learns joint generation. At inference, Reciprocal Decoding (RecD) brings these capabilities together to reassess committed actions and visual tokens under modified masks, selectively re-masking unsupported predictions for regeneration. Experiments on instruction-guided world modeling across grid-based gaming and egocentric navigation show improvements in planning, visual prediction, action-observation consistency, and reasoning grounding. Adding reciprocal checks to joint decoding raises average planning success from 70.9% to 79.1% and reduces final-frame DreamSim from 0.155 to 0.130. A paired step-level analysis further shows that triggered revisions yield a net improvement in action-observation consistency.",
+      "summary": "提出一种让规划与想象相互修正的世界模型，能边预测画面边调整动作，可用于开发更可靠的机器人导航和游戏智能体。"
+    },
+    {
+      "arxiv_id": "2611.41825v1",
+      "title": "General-purpose Medical Dense Prediction via Visual In-context Learning",
+      "title_zh": "基于视觉上下文学习的通用医学密集预测",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Yuntian Bo",
+        "Piotr Koniusz",
+        "Haofeng Zhang"
+      ],
+      "published": "2026-11-30T18:29:14Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41825v1",
+      "abstract": "We explore how to make medical vision models generalizable across diverse tasks and scenarios by introducing a General-purpose Medical Dense Prediction (GMDP) task. Inspired by recent advances in in-context learning (ICL) from NLP, we propose a Generalist Registration-Aware In-context Learner (GRAIL), which leverages the spatial similarity of paired medical images to infer targets through visual context prompts. A Spatial Registration Transformer (SRT) is introduced to model the semantic deformation between images, enabling the transformation of context labels into the target. To establish a benchmark for GMDP evaluation, we also introduce Medical Generalist (MedGen), a comprehensive dataset covering five mainstream medical dense prediction tasks with over 77K labeled images, well-organized for developing GMDP algorithms. Extensive experiments demonstrate that our approach consistently surpasses existing baselines by large margins.",
+      "summary": "提出通用医学密集预测任务和GRAIL方法，通过配对图像的视觉上下文推断目标，可用于开发跨多种医学影像任务的通用诊断模型。"
+    },
+    {
+      "arxiv_id": "2611.41823v1",
+      "title": "Shrink by the Tail, Cap by the Mean: Per-Crop Dosing for Few-Shot Denoiser Adaptation",
+      "title_zh": "按尾部收缩、按均值设限：面向少样本去噪器适配的逐裁剪区域剂量控制",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Mohammed Wattad",
+        "Tamir Shor",
+        "Alexander M. Bronstein"
+      ],
+      "published": "2026-11-30T18:28:27Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41823v1",
+      "abstract": "Adapting a pretrained denoiser to a new camera from four labeled pairs raises its mean PSNR but leaves many crops worse, and no label at deployment reveals which. Common controllers scale every correction by one shared amount, leaving harmed crops unprotected. We give each crop its own dose c, the fraction of the correction it receives. A dose harms a crop exactly when a hidden quantity, the alignment of the correction with the remaining error of the pretrained output, falls below c/2. TailDose shrinks by the tail and caps by the mean: it sets c to twice a cautious low forecast of the alignment, capped at a forecast of its mean, a plug-in of the best dose under a bound on the chance of harm. Harm then needs a forecast that is too high, so for any forecast the harmed share is at most its miss rate. Two small models, trained once on development cameras, serve all cameras and adapters. Across 20 cameras, against applying the correction everywhere, TailDose makes 13.6 times fewer crops more than 1 dB worse on low-rank adapters and 24.0 times fewer on sparse adapters, with mean-gain changes of -0.05 and +0.01 dB, neither reliably different from zero.",
+      "summary": "提出一种给图像每个裁剪区域单独分配修正剂量的方法，解决少样本适配去噪器时部分区域反而变差的问题，可用于相机去噪模型的稳健部署。"
+    },
+    {
+      "arxiv_id": "2611.41822v1",
+      "title": "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation",
+      "title_zh": "Dahlia：一种基于多模态大模型的细粒度文本-音频对齐度量方法，用于文本到音频生成",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Shuitsu Koyama",
+        "Hiroki Nishimaki",
+        "Koki Seno",
+        "Yusuke Takagi",
+        "Hina Kogure",
+        "Yuiga Wada",
+        "Shunya Nagashima"
+      ],
+      "published": "2026-11-30T18:28:05Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41822v1",
+      "abstract": "Text-to-audio generation has progressed rapidly toward realistic and diverse audio synthesis, yet reliable evaluation remains an open challenge. Widely used embedding-similarity metrics (e.g., CLAPScore) provide a useful signal for overall relevance but are not well-suited to fine-grained semantic alignment or compositional reasoning. To address this, we propose Dahlia, a multimodal large language model (MLLM)-based automatic evaluation metric that calibrates MLLM score distributions using embedding-based audio-caption alignment features. Specifically, Dahlia combines an Audio-to-Caption Alignment (A2C-Align) module with score distribution encoding and blending, leveraging both MLLM-based reasoning and similarity-based cross-modal evidence. Across XACLE, RELATE, and Clotho, Dahlia achieves the best SRCC among the compared metrics on all three benchmarks.",
+      "summary": "提出一种基于多模态大模型的自动评测指标，能精细判断生成音频与文本描述的语义是否对齐，可用于文本到音频生成系统的质量评估与筛选。"
+    },
+    {
+      "arxiv_id": "2611.41820v1",
+      "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+      "title_zh": "一个自托管、有时间预算的智能体，用开放权重模型进行Lean证明重构",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Ke Zhang",
+        "Pengzhen Lin",
+        "Zhouxing Shi",
+        "Maziar Raissi"
+      ],
+      "published": "2026-11-30T18:27:01Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41820v1",
+      "abstract": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written for particular problems. A single open-weight LLM, Qwen3.8-Flash-Next in its FP8 release without fine-tuning, is served with vLLM on four A100 80 GB GPUs and drives one tool-calling agent per problem, while the node's CPUs compile, measure and search around it. The agent edits the reference proof through tools that compile and score it in the problem's own Lean project, and every valid proof is kept as a scored candidate. Each problem runs a discovery and then a refinement phase; long conversations are rebuilt from checkpoints, model-free passes improve the best candidate, and the final choice compiles candidates on every Lean version the problem lists. All problems run concurrently in one job that ends within the 48-hour limit, setup included (the submitted proofs took 47.8 hours from the first setup step, selection included). Self-hosting on A100 required three compatibility fixes, and the context length at which a conversation is rebuilt has a sweet spot: shorter contexts score less per request, while longer ones overflow the GPU KV cache and evict cached prefixes at 60 concurrent problems (at 80k, throughput falls from about 1,700 to 530 output tokens/s). The submitted run uses 60k with CPU KV offloading. The submitted proofs score 79.25 Combined (62.48% length reduction, 76.96% heartbeat reduction, 98.3% zero-shot), and every one is fully checked by Lean's kernel. Code: https://github.com/grenadeComing/lean-refactor-arena",
+      "summary": "论文提出一个自托管的通用智能体框架，用开放权重模型在48小时内自动重构Lean数学证明，可用来开发高效压缩和优化形式化证明的工具。"
+    },
+    {
+      "arxiv_id": "2611.41819v1",
+      "title": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
+      "title_zh": "Prefix-LM：面向宽度自适应渐进推理的前缀不变Transformer",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "authors": [
+        "Riccardo Zaccone",
+        "Avi Trost",
+        "Martín Bravo",
+        "Xinyang Xu",
+        "Alexander Yun",
+        "Frederic Sala",
+        "Carlo Masone",
+        "Stefanos Laskaridis",
+        "Samuel Horváth"
+      ],
+      "published": "2026-11-30T18:26:55Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41819v1",
+      "abstract": "LLMs require a significant amount of resources during autoregressive generation, but not all tokens are equal. Token prediction is a task of varying difficulty, but monolithic architectures allocate the same compute regardless of the difficulty of prediction. Progressive inference, where representations are incrementally computed and refined as needed, can address this challenge. This has traditionally been achieved through early-exiting methods that operate along the depth dimension of the network. Elastic networks that operate along the width dimension can select a different computational budget per input, but the resulting outputs cannot be progressively refined. We identify the missing property as prefix invariance: the intermediate representations of smaller submodels are prefixes of larger ones. To this end, we propose Prefix-LM: an architectural design that achieves prefix invariance by enforcing block-triangular maps, enabling KV cache sharing and full reuse of intermediate computations. We apply Prefix-LM at the 1B scale, demonstrating practical speedups and establishing prefix invariance as a useful foundation for adaptive computation.",
+      "summary": "提出一种前缀不变Transformer架构，让不同宽度的子模型共享中间计算结果，从而按输入难度动态分配算力，可用于开发更省算力、推理更快的自适应大模型应用。"
+    },
+    {
+      "arxiv_id": "2611.41815v1",
+      "title": "Optimal Learning of Logical Semantics from Data",
+      "title_zh": "从数据中最优学习逻辑语义",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Anagha Tiwari",
+        "Alexander G. Gray",
+        "Jonathan Lenchner",
+        "Sasha Rubin",
+        "Nick Feamster",
+        "Wojciech Szpankowski"
+      ],
+      "published": "2026-11-30T18:26:06Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41815v1",
+      "abstract": "A learner that induces logic programs from a template $L$ of $N$ candidate Horn clauses is handed the $2^N$ clause-sets $S\\subseteq L$, but most of them deduce the same facts. What it can actually learn is the set $Ω_L$ of realizable deductive closures, the distinct meanings (semantic contents) the template can express. Learning theory takes the hypothesis class as given; here it is not. $Ω_L$ exists only implicitly, as the image of a least-fixpoint map, and its size, its VC and Littlestone dimensions, and even a way to run the optimal learners over it become available only once it is constructed. We construct it for two recursive families. For the bandwidth-$d$ reachability template on $n$ atoms the semantic capacity $C(L)=\\log_2|Ω_L|$ is $n\\log_2ρ_d$ bits, with $ρ_d$ the $d$-bonacci constant, against about $dn$ syntactic bits; for nonlinear transitive closure on $m$ constants it is $\\tfrac14 m^2(1+o(1))$ bits. Standard finite-class results applied to $Ω_L$ then become closed-form rates: Halving makes at most $C(L)$ mistakes, the minimax log-loss (Shtarkov) regret equals $C(L)$ once the queries separate the contents, and the agnostic $0/1$ regret is $Θ(\\sqrt{C(L)\\,T})$ for both families, whose Littlestone dimension is of order $C(L)$. Under random base facts, the size of a content and its semantic compression (how much of a random program its meaning makes redundant) share a sharp threshold at one base fact per constant: below it the meaning determines the program up to $O(\\log m)$ bits, above it a constant fraction of the program is redundant. On real data (Padgett's Florentine families and WordNet) the $2^{40}$ clause-sets of the Florentine template collapse onto $4{,}104$ contents. Under label noise, version-space pruning loses the target in every run, while exponen",
+      "summary": "该研究构建了逻辑程序模板可表达的全部不同语义内容，并据此给出最优学习算法的闭式误差率，可用于开发从数据中学习逻辑规则的程序合成与知识推理应用。"
+    },
+    {
+      "arxiv_id": "2611.41813v1",
+      "title": "NoLBERT Calls It: What Managers Will Say, and When the Market Knows It",
+      "title_zh": "NoLBERT预言：管理者会说什么，市场何时知晓",
+      "categories": [
+        "q-fin.GN",
+        "cs.CL",
+        "q-fin.ST",
+        "q-fin.TR"
+      ],
+      "authors": [
+        "Kevin Foley",
+        "Jonathan Hartadi",
+        "Shivesh Prakash",
+        "Hino Wirachapong Suwanphibun",
+        "Swapnil Vatsal"
+      ],
+      "published": "2026-11-30T18:25:55Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41813v1",
+      "abstract": "Kalshi sells contracts that pay a dollar if a company's executives say a given word on their next earnings call. We show that a language model with no view of the future can forecast these words, and that a week before the call it knows something the market does not. NoLBERT-Mentions reads a firm's two previous calls through NoLBERT-Calls, an encoder pretrained on text from 1976 to 1995 and adapted to calls up to 2023, and adds the word's mention history. On 70,231 contracts from 2025-26 calls it improves on a history-only model by 2.7% in Brier score, level with encoders pretrained on modern financial and web text. Added to the Kalshi price a week before the call, it cuts the price's Brier score by 2.3%; the price then moves a third of the way toward the model, as far as the outcomes justify, and has caught up by the hour of the call. Trading on the disagreement earns +5.4 cents per contract after fees on later calls (t = 3.7), against +0.3 cents for the same rule on the price alone. Backtests on the years an encoder has read flatter FinBERT-Calls 5.5 times as much as NoLBERT-Calls.",
+      "summary": "用不看未来的语言模型预测公司高管在财报电话会上会说的词，比市场提前一周预判，可开发事件交易与预测市场套利应用。"
+    },
+    {
+      "arxiv_id": "2611.41809v1",
+      "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+      "title_zh": "FormalGen：面向组合式设计的物理机制智能体形式化与验证",
+      "categories": [
+        "cs.AI",
+        "cond-mat.mtrl-sci",
+        "cs.LO"
+      ],
+      "authors": [
+        "Lee Marom",
+        "Markus J. Buehler"
+      ],
+      "published": "2026-11-30T18:24:26Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41809v1",
+      "abstract": "Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalGen, a multi-agent framework that brings this paradigm to physics-driven design, applied to multiscale materials. Agents formalize published mechanisms as category-theoretic models, propose mutations with genetic operators, and use Lean to check behavioral claims before finite-element testing. In one mutation, agents couple sunflower phototropism to bamboo graded-wall mechanics through bending-induced fiber reorientation. The model predicts a 2.46-fold increase in flexural rigidity, and simulations yield 2.45-fold between prescribed orientations. Ranking by interface and domain compatibility finds 100 verified connections with 97% fewer candidates than connectivity-based ranking. From 8 to 32 mechanisms, proofs of individual laws increase fourfold while two-mechanism chains certified by proof reuse increase 27-fold, a basis for cumulative discovery.",
+      "summary": "提出多智能体框架FormalGen，把已发表的物理机制形式化为范畴论模型并用Lean验证，再组合创新，可用于开发多尺度材料与结构的高效设计工具。"
+    },
+    {
+      "arxiv_id": "2611.41807v1",
+      "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+      "title_zh": "小型语言模型能否通过微调可靠地进行基本方位推理？",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Dimitrios Andreakis",
+        "Robert E. Blackwell",
+        "Anthony G. Cohn",
+        "Manolis Koubarakis"
+      ],
+      "published": "2026-11-30T18:24:02Z",
+      "pdf_url": "https://arxiv.org/abs/2611.41807v1",
+      "abstract": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-aware autonomous agents on resource-constrained edge devices (e.g., real-time embodied robotics and local navigation agents). In this paper, we investigate whether small language models can be fine-tuned to reliably perform cardinal direction reasoning. Through a controlled, 11-part diagnostic ablation study on the benchmark of Cohn and Blackwell (2024) (hereafter referred to as the COSIT-CD benchmark), we evaluate a 1-billion-parameter model (gemma-3-1b-it) to reverse-engineer its spatial learning mechanics. We discover that text-based small language models do not possess an inherent capacity for cardinal direction reasoning; rather, their spatial deduction relies heavily on discrete syntactic pattern matching. We demonstrate that while In-Context Learning and generic spatial datasets (StepGame) fail to bridge this reasoning gap, targeted weight updates can teach the model to correctly apply conflicting spatial rules and ignore irrelevant vocabulary. Ultimately, we define the \"Minimum Viable Dataset\", a rigorously curated framework designed to isolate the exact syntactic thresholds required for cardinal direction reasoning. By explicitly mapping these syntactic structures, our model trained on this dataset achieves 100.00% accuracy on the COSIT-CD benchmark, demonstrating that reliable, domain-specific spatial logic can be embedded directly into highly constrained architectures. All scripts, datasets, and experimental results are publicly available at our GitHub repository (https://github.com/EncodedMind/Can-Small-Language-Models-reas",
+      "summary": "研究发现小模型靠语法模式匹配而非真正理解方位，通过精选最小数据集微调后可在方位推理基准上达到百分之百准确率，有望用于边缘设备上的实时导航机器人和空间智能体。"
+    }
+  ]
+}
