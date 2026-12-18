@@ -1,0 +1,778 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T10:59:45+08:00",
+  "schema_version": 1,
+  "total": 40,
+  "papers": [
+    {
+      "arxiv_id": "2612.27825v1",
+      "title": "Can Contrast Modulation Reverse the Estimated Direction of Rightward Motion at Two Speeds? Correlation Detectors and the FlyVis Optic Flow Model",
+      "title_zh": "对比度调制能否在两个速度下逆转估计的向右运动方向？相关检测器与FlyVis光流模型",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Vasilii Korolkov"
+      ],
+      "published": "2026-12-17T03:25:47Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27825v1",
+      "abstract": "A grating can drift steadily to the right while changes in contrast reverse a motion detector's estimate. If a different contrast waveform can reverse the estimate at each of two speeds, can one waveform reverse both? For a two-delay correlation detector we construct two such speeds and prove that every shared periodic gain with the specified positive floor and fixed mean leaves at least one normalized response at or above 72/121. This bound is attained. For a first-order temporal filter, individual reversals coexist with exclusion of a shared reversal throughout the retention interval 0.859-0.861 per frame. At retention 0.95 an explicit waveform reverses both. We then measured an internal horizontal motion signal in one connectome-constrained FlyVis network trained to estimate optic flow. At its configured 20-ms update, all 18 in-band sinusoidal modulations preserved direction at both starting phases. For the phase-mean responses, carrying forward the control amplitude gave a mean absolute error of 0.028 tuning peaks, compared with 0.090 for a quadratic rule based on the stimulus spectrum. In a separate apparent-motion test, an 80-ms gray interval reversed the population response at the configured update. At 2.5 ms the response was positive at both tested wavelengths. All measurements use checkpoint 000. The other 49 released networks were not measured. The benchmark provides the stimulus pixels, signed responses and exact certificate checks for reproducing these results.",
+      "summary": "论文研究对比度变化能否同时逆转两个速度下的运动方向估计，并验证了果蝇光流模型中的方向信号，可用于开发更可靠的运动检测与光流估计应用。"
+    },
+    {
+      "arxiv_id": "2612.27824v1",
+      "title": "PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding",
+      "title_zh": "PanoViT：将球面几何应用于视觉Transformer以实现高效360°全景理解",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Eunji Chon",
+        "Inpyo Song",
+        "Jangwon Lee"
+      ],
+      "published": "2026-12-17T03:25:23Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27824v1",
+      "abstract": "Despite the strong generalizability of vision foundation models, they struggle to achieve comparable performance on panoramic images due to spatial distortion and horizontal boundary discontinuity. Existing methods attempt to mitigate distortion by replacing conventional square patches with tangent patches. However, they retain the original patch locations and strides, resulting in severe oversampling near the poles. This leads to computational redundancy and conflicts with the non-overlapping patch sampling used in Vision Transformers. To address these limitations, we propose PanoViT, which adjusts tangent patch sampling to reduce overlap from 81.5% to 1.3%. We further introduce a 3D RoPE that incorporates continuous spherical geometry into positional encoding while adapting to varying input resolutions. Experiments on panoramic depth estimation and semantic segmentation demonstrate that PanoViT outperforms directly finetuned vision foundation models and achieves competitive performance with state-of-the-art methods. Furthermore, PanoViT reduces the number of patches by 36.1%, significantly improving efficiency. PanoViT can be applied to various ViT architectures, addressing spatial distortion and boundary discontinuity while improving computational efficiency.",
+      "summary": "针对全景图像的空间畸变和水平边界不连续问题，提出PanoViT调整切平面采样并引入球面3D位置编码，可高效用于全景深度估计和语义分割等应用。"
+    },
+    {
+      "arxiv_id": "2612.27810v1",
+      "title": "DAL-PCQA++: A Multi-Task Benchmark for Distortion-Level and Language-Driven Point Cloud Quality Assessment",
+      "title_zh": "DAL-PCQA++：面向失真等级与语言驱动的点云质量评估多任务基准",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Swarna Chakraborty",
+        "Gabriel De Castro Araújo",
+        "Marcelo M. Carvalho",
+        "Mylene C. Q. Farias"
+      ],
+      "published": "2026-12-17T03:10:27Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27810v1",
+      "abstract": "Point Cloud Quality Assessment (PCQA) methods traditionally focus on predicting overall perceptual quality scores, providing limited insight into the types and severity of individual distortions. Moving toward interpretable and explainable PCQA requires evaluating whether models can identify these distortions and describe them accurately. We introduce DAL-PCQA++, an extended distortion-aware, language-annotated benchmark comprising 3,542 point clouds from four established PCQA datasets. It covers eleven annotation categories with severity or texture-identifiability levels, overall quality labels, and structured natural-language descriptions. We construct 46,046 instruction-style question-answer pairs spanning distortion presence detection, severity estimation, dominant distortion identification, overall quality classification, and quality description. Evaluation of six multimodal large language models shows that task-specific fine-tuning improves performance across these tasks, while zero-shot performance remains limited under the evaluated protocol. Models using rendered views generally outperform the evaluated point-based models in severity estimation and overall quality prediction. However, rare geometric distortions remain difficult to detect, and fluent quality descriptions can contain incorrect distortion attributes, highlighting the gap between readable explanations and perceptual accuracy. DAL-PCQA++ advances the development and evaluation of interpretable quality assessment by measuring how accurately models identify and communicate specific perceptual degradations. The dataset is publicly available at https://github.com/swarna96/DAL-PCQA-PP.",
+      "summary": "该基准让模型能识别点云失真类型与严重程度并用自然语言描述质量，可用于开发可解释的点云质量评估与自动质检应用。"
+    },
+    {
+      "arxiv_id": "2612.27806v1",
+      "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+      "title_zh": "Loghub-3.0：面向智能体云系统的大规模软件工程对齐可观测性基准",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "authors": [
+        "Shihao Weng",
+        "Jiongchi Yu",
+        "Yang Feng",
+        "Jinyang Liu",
+        "Zhihan Jiang",
+        "Xinfeng Li",
+        "Yang Liu",
+        "Michael R. Lyu"
+      ],
+      "published": "2026-12-17T03:07:24Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27806v1",
+      "abstract": "Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorized requests while containers stay healthy and resource usage remains flat. We present Loghub-3.0, an observability benchmark that links runtime telemetry to real software defects and the source revisions deployed before and after each fix. We reproduce 40 vulnerabilities across 410 runs on Atrium, an enterprise cloud platform integrating 27 unmodified open-source products. Running the same request on vulnerable and patched deployments lets us distinguish successful exploits from blocked attempts. Our monitoring pipeline detects 76.7% of injected faults (96.7% per service). Across 19 AIOps and security detectors, the best detection rate drops from 60.8% for attacks versus benign traffic to 6.7% for successful versus blocked attacks. Fusing logs, metrics, packets, execution traces, and security rules catches only 9 of 40 CVEs (1 of 16 quiet CVEs on consecutive patches), and 12 unmodified root-cause analysis methods achieve zero lift over blocked-run topology bias. Conventional telemetry records request syntax and resource impact while omitting security decisions, and 30 of 40 CVEs lack a check to log. Checking extracted action context externally against intended policy separates 12 of 30 quiet CVEs at zero false positives and transfers unchanged to all 3 wire-visible CVEs across 7 unseen AI products, motivating resource-sink spans for decision-plane observability.",
+      "summary": "论文针对云系统难以发现“请求合法但未授权”的隐蔽漏洞，构建了关联真实缺陷与修复前后版本的观测基准，可用于开发能识别静默攻击的智能运维与安全检测应用。"
+    },
+    {
+      "arxiv_id": "2612.27804v1",
+      "title": "Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations",
+      "title_zh": "矢量图形生成：结构化视觉程序合成、编辑与评估",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Meng Lou",
+        "Linwei Chen",
+        "Qijia Tian",
+        "Yizhou Yu",
+        "Hong-Yu Zhou"
+      ],
+      "published": "2026-12-17T03:05:40Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27804v1",
+      "abstract": "Scalable Vector Graphics (SVG) and related vector formats encode images as editable, resolution-independent programs used across digital design, scientific communication, document authoring, and user interfaces. Generative models have changed how such programs are produced, from differentiable inverse rendering and diffusion-guided optimization to language models that write SVG code and agents that plan, render, inspect, and revise their own output. This survey treats SVG generation as structured visual program synthesis. A generated SVG is useful only if it parses, renders the intended content, keeps a compact and editable source, and meets the needs of its target domain. We classify the reviewed methods along four axes, namely task, generation mechanism, feedback loop, and application domain. Using this classification, we review the main method families across generation, recovery, editing, and animation, alongside the datasets and benchmarks of the field. We describe the evaluation metrics in current use together with what each can and cannot detect, and we organize recurring failure modes into a minimum reporting standard. We close with open problems in long-context SVG modeling, scientific figure generation, editability evaluation, and animation.",
+      "summary": "本文系统梳理了如何让模型生成可解析、可编辑的矢量图形程序，可用于设计工具、科学绘图和文档排版等应用。"
+    },
+    {
+      "arxiv_id": "2612.27792v1",
+      "title": "TerriFi: Territory Fields of the Earth",
+      "title_zh": "TerriFi：地球的区域场",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Maan Qraitem",
+        "Brian Wei",
+        "Daniel Cher",
+        "Eric Xing",
+        "Isaac Corley",
+        "Nathan Jacobs"
+      ],
+      "published": "2026-12-17T02:55:00Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27792v1",
+      "abstract": "Location encoders map geographic coordinates to representations summarizing local semantic information. However, most use a single network to represent a huge, constantly changing Earth. Fitting this into one model is difficult, and updating it as new data arrives is costly. Moreover, these models represent the Earth through scale-ambiguous points, whereas people understand geography through various regions, from cities to biomes. Building on this intuition, we propose TerriFi, which partitions the Earth into semantically coherent territories that can be fitted and updated independently, mirroring how geospatial data is natively stored. Each territory is represented by a compact local code that a shared decoder maps to a full embedding. This structure enables efficient, localized updates, as fitting to new imagery only requires updating the territories the new data covers, while additional modalities can be incorporated as independent layers. TerriFi also natively represents the Earth as a collection of regions instead of scale-ambiguous points, giving a native way to answer region and polygon queries: any area is a composition of the lightweight territories it overlaps with no expensive point sampling. Despite being one-third the size of the strongest published location encoder, TerriFi outperforms it on point and regional benchmarks. Compared with an implicit encoder trained on the same data, TerriFi is more accurate and faster, while supporting local updates and additional modalities without degrading performance.",
+      "summary": "提出把地球划分为可独立拟合更新的语义区域来编码地理位置，能更准更快地支持区域查询，可用于地图检索、遥感更新和地理推荐等应用。"
+    },
+    {
+      "arxiv_id": "2612.27786v1",
+      "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
+      "title_zh": "CircuPlan：面向多层公共建筑的流线优先语言生成建筑方法",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "authors": [
+        "Xuyou Yang",
+        "Immanuel Koh"
+      ],
+      "published": "2026-12-17T02:39:56Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27786v1",
+      "abstract": "Floor-plan generation in architecture has focused largely on single-storey houses and apartments. Language-driven generators built for robot navigation have extended it to multi-storey public buildings, yet a route a robot can traverse is not necessarily one that occupants would accept. Patients may have to pass through a staff restroom to reach a consultation room, and stairwells can be too small for their flights and landings. We present CircuPlan, a language-driven method that plans room access and vertical circulation together when generating multi-storey public buildings. From a text prompt, CircuPlan determines which space each room opens onto and reserves enough shared wall for the entrance. It aligns stair cores across storeys and sizes them according to floor height. As it subdivides each floor, it can revise earlier partitions to keep every room accessible and well proportioned. Across 100 briefs spanning ten building types and two to six storeys, CircuPlan completed 78 buildings with 306 floors. In these plans, none of the 2,865 audited rooms requires passing through an unrelated room, compared with 33\\% of rooms (1,035 of 3,120) in buildings generated by the original pipeline for robot navigation. All 84 stair cores meet the minimum size required by their floor height. By designing circulation first and verifying it throughout, CircuPlan turns LLM-generated layouts from plausible pictures into editable, checkable starting points for multi-storey public building design.",
+      "summary": "它解决了语言生成多层公共建筑时房间动线和楼梯尺寸不合理的问题，可用来快速生成可编辑、可核查的医院等公共建筑平面设计初稿。"
+    },
+    {
+      "arxiv_id": "2612.27774v1",
+      "title": "Reading the Up Axis in the Gripper Plane: What Should a Vision-Language Model Report?",
+      "title_zh": "在夹爪平面中读取上轴：视觉语言模型应当报告什么？",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Haizhou Ge",
+        "Mengshuo Wang",
+        "Chen Wang",
+        "Lu Shi",
+        "Lei Han",
+        "Guyue Zhou",
+        "Ruqi Huang"
+      ],
+      "published": "2026-12-17T02:28:30Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27774v1",
+      "abstract": "A robot setting a grasped object down upright needs its up axis. When the object's symmetry plane lies near the plane midway between the finger pads, kinematics locate this gripper plane, and in a view of it the up axis is a line whose angle gives the rotation to upright. We ask how a vision-language model (VLM) should report that line: pointing at its two ends, or stating an angle, an angle against drawn guides, a left or right deviation, or the letter of one of several drawn candidate lines. Across seven untuned open VLMs, pointing reads the axis within 15 degrees a median of 21 to 31 points more often than any other format. After fine-tuning Qwen3.8-27B in three formats, pointing and stating the angle differ inconclusively and both lead the lettered lines by 14 to 17 points. Fine-tuned to point, this model reads 80 to 83% of nearly 800 simulated grasp states in eight shape classes, and, told which end is up, places 93 to 94% of the six upright classes' states that the true axis places upright, after a second, corrective reading. Mask geometry comes close only with each object's shape priors, two small models trained on the same data read at least 12 points fewer, and a reconstruction reader, its axis projected onto the plane, places 8.5 to 13.3 points fewer after the second reading.",
+      "summary": "论文研究视觉语言模型如何报告夹爪平面中的物体上轴，发现用指向两端的方式最准，可用于让机器人把抓取的物体竖直放正。"
+    },
+    {
+      "arxiv_id": "2612.27768v1",
+      "title": "What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance",
+      "title_zh": "地形对洪水地图降尺度模型说了什么？地形引导的实证研究",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "authors": [
+        "Zihao Luo",
+        "Zhonghou Xu",
+        "Conrad Zorn",
+        "Emily M. Lane",
+        "Jingfeng Zhang"
+      ],
+      "published": "2026-12-17T02:20:46Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27768v1",
+      "abstract": "Simulating accurate, high-resolution flood maps with hydrodynamic models on fine grids is computationally expensive and time-consuming for large catchments. A cheaper and faster alternative is to simulate the flood on a coarse grid and then apply flood map downscaling, which refines the resulting flood maps onto a fine grid. To address the ill-posedness of the refinement, flood map downscaling should be formulated as a guided super-resolution problem, with the fine-grid topography as the guidance. However, most of the recent studies simply incorporate the fine-grid topography and fuse it with the coarse-grid flood map at a single scale. What the topography tells a flood map downscaling model remains poorly understood. Therefore, we conduct an empirical study of topographic guidance on a public benchmark. We first compare, to our knowledge, all open-source flood map downscaling models. With the strongest of them, the Topography-Guided Progressive Focused Transformer (TG-PFT), we remove and perturb the topographic features, vary the fusion strategy of the fine-grid topography, and evaluate the model under rainfall outside the training distribution and in an unseen catchment. Results show that topographic guidance improves the prediction of the flood extent and the water depths, with most of this improvement provided by the digital elevation model (DEM). Fusing the fine-grid topography at every scale from the coarse to the fine grid outperforms fusing it at a single scale or omitting it altogether. The advantage of this multi-scale topographic guidance over single-scale fusion increases with the downscaling factor. Furthermore, topographic guidance improves out-of-distribution generalization and cross-catchment transferability. Our code will be made publicly available.",
+      "summary": "论文通过实证研究揭示了地形引导如何帮助把粗网格洪水模拟结果精细化为高分辨率洪水地图，可用于开发低成本、高精度的洪水淹没范围和水深预测应用。"
+    },
+    {
+      "arxiv_id": "2612.27765v1",
+      "title": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression",
+      "title_zh": "超越静态保真度：面向键值缓存压缩的追加观测失真",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.DC"
+      ],
+      "authors": [
+        "Jun He",
+        "Deying Yu"
+      ],
+      "published": "2026-12-17T02:17:16Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27765v1",
+      "abstract": "Key-value (KV) cache compression is essential for long-context language model inference, yet preserving current attention outputs does not necessarily preserve future attention behavior. In softmax attention, discrepancies in historical partition mass can remain invisible to static compression objectives and become consequential when new tokens are appended. We develop a continuation-aware compression framework based on append-observational distortion (AOD), establishing representation limits for separable attention kernels, deriving compositional fidelity guarantees for quantized attention states, and showing that independently compressed historical blocks can be maintained without accumulating cross-block compression error. This analysis motivates mixed-precision allocation based on future observable distortion rather than current attention-output error alone. Controlled experiments on Qwen2.5-7B and Llama-3.1-8B under matched physical storage caps show that AOD-guided allocation reduces mean held-out next-token KL divergence by approximately 10%--12% relative to current-output-error allocation. The packed compression framework achieves a fourfold reduction in pre-decode KV storage, while offline profiling substantially reduces compression overhead. Together, these results demonstrate the practical value of continuation fidelity as an optimization principle for LLM memory management.",
+      "summary": "论文提出一种考虑后续生成过程的键值缓存压缩方法，解决静态压缩忽视未来注意力偏差的问题，可用于开发更省显存的长文本大模型推理系统。"
+    },
+    {
+      "arxiv_id": "2612.27764v1",
+      "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+      "title_zh": "因果健康智能体：从可穿戴传感器异常到有证据支撑的解释",
+      "categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.LG"
+      ],
+      "authors": [
+        "Farnaz Sadat Mirnezami",
+        "Heidar Davoudi",
+        "Ali Neshati"
+      ],
+      "published": "2026-12-17T02:17:09Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27764v1",
+      "abstract": "Smartwatches provide continuous longitudinal measurements of physiological and behavioral health, creating new opportunities for personalized health monitoring. However, translating an individual's anomalous wearable patterns into interpretable explanations of what may have contributed to those changes, and determining whether such relationships are supported by medical evidence, remains underexplored. To address this challenge, we present Causal Health Agent, a personalized framework that connects smartwatch anomalies with lag-aware temporal causal structure, ranks candidate upstream explanations, verifies the resulting pathways against medical evidence, and generates evidence-grounded health narratives. We evaluate the framework on longitudinal smartwatch data by assessing the performance of its individual components, comparing approaches for retrieving medical evidence, and evaluating the generated health narratives through automated assessment and physician evaluation.",
+      "summary": "该研究解决了如何把智能手表检测到的异常转化为有医学证据支持的解释，可用于开发个性化健康监测与异常原因分析应用。"
+    },
+    {
+      "arxiv_id": "2612.27759v1",
+      "title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+      "title_zh": "知道为何不答：评估视频智能体在长时第一人称录像上的诊断性弃答",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Yuho Lee",
+        "Jisu Shin",
+        "Chanjoong Kim",
+        "Minsun Yu",
+        "Hayoon Park",
+        "Jihwan Bang",
+        "Juntae Lee",
+        "Kyuwoong Hwang",
+        "Fatih Porikli",
+        "Hwanjun Song"
+      ],
+      "published": "2026-12-17T02:11:29Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27759v1",
+      "abstract": "Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under limited camera field of view, their questions frequently contain false premises, referential or temporal ambiguities, or unverifiable details. Existing video QA benchmarks and memory agents focus almost exclusively on finding an answer or making a binary refusal decision, leaving untested whether agents can explain why a question cannot be answered as asked. We introduce EgoDIA, a diagnostic abstention benchmark over 211 long egocentric recordings totaling 503 hours from Ego4D and EgoLife. EgoDIA provides 2,340 human-verified queries comprising 1,638 unattested queries across three defect families and seven categories alongside 702 paired attested queries, scoring fine-grained defect diagnosis separately from binary refusal. We evaluate 14 video-agent and abstention methods on three shared multimodal large language model backbones, alongside 19 standalone models. The best method reaches only 34.4% diagnosis recall averaged over the three backbones. Providing annotated evidence windows to memory agents yields minimal diagnostic gains, pointing to post-retrieval query verification as a major bottleneck. Finally, test-time thinking mainly suppresses false refusals, while fine-tuning on EgoDIA raises diagnosis recall to 69.5% on seen defect types. Controlled ablations suggest reliance on question priors under mismatched evidence and poor transfer to a held-out defect family.",
+      "summary": "针对可穿戴设备长时录像中用户提问常含错误前提或歧义的问题，提出诊断性弃答基准，让智能体不仅拒绝回答还能说明原因，可用于开发更可靠的个人记忆助手。"
+    },
+    {
+      "arxiv_id": "2612.27757v1",
+      "title": "Generalizing Multi-Modal Learning with Causal Complete Cause Discovery",
+      "title_zh": "用因果完整原因发现泛化多模态学习",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "authors": [
+        "Jingyao Wang",
+        "Wenwen Qiang",
+        "Jiahuan Zhou",
+        "Changwen Zheng",
+        "Hui Xiong",
+        "Gang Hua"
+      ],
+      "published": "2026-12-17T02:08:24Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27757v1",
+      "abstract": "Multi-Modal Learning (MML) aims to learn effective representations across modalities for accurate prediction. Existing approaches typically emphasize modality consistency or specificity, but from a causal perspective, they risk producing representations that are insufficient or unnecessary. We argue that effective MML representations must be both causally sufficient and necessary. To achieve this, we introduce Causal Complete Cause ($C^3$), which quantifies the probability that a representation satisfies sufficiency and necessity. Unlike prior works that rely on strong assumptions such as exogeneity and monotonicity, we relax these conditions to account for practical challenges in MML, including spurious correlations, modality conflicts, and causal sustenance under interventions. We first establish the definition and identifiability of $C^3$, supported by an instrumental variable that enables estimation without exogeneity or monotonicity. We then propose $C^3$ risk as a measurement framework, operationalized through a twin network: (i) a real-world branch that employs the instrumental variable to extract causal factors with causal bundle constraints for sufficiency evaluation, and (ii) a hypothetical-world branch that generates counterfactuals via gradient-based adjustments and sustenance-preserving constraints for necessity evaluation. Theoretical analyses confirm the reliability and generalization of this design. Finally, we develop $C^3$ Regularization, a plug-and-play method that minimizes $C^3$ risk to enforce causal completeness in learned representations. Extensive experiments across various benchmarks validate its effectiveness and robustness in practical MML settings.",
+      "summary": "该论文提出一种衡量多模态表示因果充分性与必要性的方法，能用来开发更稳健的多模态预测应用，减少虚假关联和模态冲突带来的干扰。"
+    },
+    {
+      "arxiv_id": "2612.27750v1",
+      "title": "Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting",
+      "title_zh": "触摸以信任：手套箱废物分拣中行动前通过触摸核验视觉语言断言",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "authors": [
+        "Prathap Selvakumar"
+      ],
+      "published": "2026-12-17T01:56:48Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27750v1",
+      "abstract": "A vision-language model (VLM) can name a container from a photo. It cannot see how heavy the container is, and behind an opaque or metal wall it cannot see what is inside. In a nuclear glovebox, a wrong guess can send free liquid to a solid-waste drum or crush a fragile container. We built a robot that treats each VLM statement as a claim to check. It tests the claim with cheap physical probes and hands the container to a human operator when it is still unsure. One particle belief over container type, contents, fill and mass takes in four kinds of evidence: the VLM, a capacitive fingertip that senses contents through the wall, a 3 cm lift that weighs the container, and a sideways shake that makes free liquid slosh. Placement uses an asymmetric Bayes rule with a reject option. Seventeen robots, each one component apart from another, run in MuJoCo on the same 400 held-out scenes, with claims from a real VLM (Qwen3-VL-8B) on rendered images, and are compared with exact paired tests. Most of the safety comes from a strict limit on the solid drum: a robot forced to act on every container drops from 16.5% to 2.0% unsafe endings. Checking the VLM is safer than believing it (1.25% vs 3.5% unsafe, p = 0.004), but it costs autonomy: 77.25% of containers are handed over, nearly all of them metal. The shake works through any wall and lifts the share sorted without help from 21% to 53.5%, including 88 of 200 metal containers. A tabular credit-assignment learner, Visual Causal-chain Bookmarking (VCBM), learns when to probe and where to place from a final score alone. It matches the hand-written rule with fewer tests, and it can learn what quantised raw sensor readings mean without a physics model (44.5% sorted). The sensors are simulated with the same measurement equations the estima",
+      "summary": "该研究让机器人在核废料手套箱分拣前用称重、电容和摇晃等物理探测核验视觉语言模型的判断，避免误放危险废物，可用于开发更安全的核废料自动分拣机器人。"
+    },
+    {
+      "arxiv_id": "2612.27739v1",
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "title_zh": "BSM 图谱：超越标准模型的力与物质",
+      "categories": [
+        "hep-ph",
+        "cs.AI"
+      ],
+      "authors": [
+        "Davi Bastos Costa",
+        "James Evans",
+        "Chenhao Tan"
+      ],
+      "published": "2026-12-17T01:36:40Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27739v1",
+      "abstract": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. The resulting catalogue contains 11,688 distinct theories across 258 gauge algebras. We find that scientific attention is highly concentrated, with the ten most studied theories collectively appearing in two thirds of the 31,307 linked papers. A keyword search of the linked papers' titles and abstracts associates 53.5% of theories with at most one problem and 90.0% with at most one mechanism. The common entry format makes the atlas easy to extend with further calculations; as examples, we derive perturbative anomaly equations and count renormalizable operators. Individual theories beyond the Standard Model (BSM) usually play a secondary role in particle physics, in part because we can write down far more of them than we have time to study in detail. With AI, it may become possible to systematically work out what each one predicts and compare whole families of theories with experiment. The prospect that AI could make charting the space of theories at scale both feasible and important motivates our atlas. We outline how the atlas could support AI-assisted BSM phenomenology, reinforcement learning in BSM theory space, simulation-based inference of forces and matter, and a benchmark for AI models.",
+      "summary": "用 AI 从十余万篇论文中提取出 1.1 万余种超越标准模型理论并统一编目，可用于系统比较理论预言、辅助粒子物理现象学研究与 AI 模型评测。"
+    },
+    {
+      "arxiv_id": "2612.27738v1",
+      "title": "SOLAR: Neural Operator Training with Solver Online Labeling and Replay",
+      "title_zh": "SOLAR：基于求解器在线标注与回放的神经算子训练",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Átila Ambrósio Luna",
+        "Ulisses Braga-Neto",
+        "Maziar Raissi",
+        "Eduardo Gildin"
+      ],
+      "published": "2026-12-17T01:32:26Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27738v1",
+      "abstract": "We propose a novel training paradigm for neural operators where the learning targets are provided by a classical PDE solver applied on the neural operator outputs themselves. Training with solver online labeling (SOL) changes the traditional logic of applying the classical solver offline, storing its rollouts, and then training the neural operator on those. The methodology can be applied in principle to any neural operator and classical solver. By training the neural network on outputs of the solver on the network outputs, the neural operator becomes a fast surrogate of the classical solver during inference-time rollouts. Inspired by imitation learning with replay, SOLAR (Solver Online Labeling And Replay) achieves higher training efficiency by storing a limited number of previous pairs of inputs and outputs and not querying the solver at every step. A theoretical analysis shows that the rollout error of an autoregressive neural operator is bounded by its solver residual on its own states and that a SOLAR-trained neural operator that fits the archive drives the residual to the approximation error of the network class. On seven one-dimensional PDE benchmarks, SOLAR-FNO (Fourier Neural Operator with SOLAR training) is more accurate than SOL-FNO without replay on 12 of 14 equation-grid pairs while using one quarter of the solver evaluations, reproduces the Cahn-Hilliard solver to 0.2% where SOL-FNO and a conventionally trained FNO stay at the error of the identity map, and, without any offline dataset, is as accurate as a conventionally trained FNO on half of the pairs where the latter learns; on two-dimensional Navier-Stokes it reaches a lower error than the conventionally trained FNO in less training time.",
+      "summary": "提出一种让神经算子边训练边由传统求解器在线标注并回放少量样本的方法，训练更快更准，可用于开发偏微分方程的快速代理求解器。"
+    },
+    {
+      "arxiv_id": "2612.27737v1",
+      "title": "Depth- and Rank-Selective Multilinear Transformation Layers for Compact CNNs",
+      "title_zh": "面向紧凑型卷积神经网络的深度与秩选择性多线性变换层",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Van Tien Nguyen",
+        "Mayur Dhanaraj",
+        "Panagiotis Markopoulos"
+      ],
+      "published": "2026-12-17T01:30:34Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27737v1",
+      "abstract": "Convolutional Neural Networks (CNNs) have become indispensable in modern computer vision, yet their deeper layers are often heavily overparameterized and computationally inefficient. We present Multilinear Transformation Layers (MTLs), a simple and effective alternative that replaces select convolutional layers with global multilinear transformations applied directly on activation tensors. By shifting from kernel-level factorization to activation-level projections, MTLs retain expressivity while offering substantial reductions in parameters and multiply-accumulate (MAC) operations. We introduce two complementary strategies: D-MTL (Depth-selective MTL), which replaces the $T$ deepest convolutional layers, and Rk-MTL (Rank-selective MTL), which replaces layers whose normalized effective rank falls below a threshold $τ$. Both variants are fully differentiable and end-to-end trainable. Empirical studies on ResNet-50 (ImageNet-1K), ResNet-101 (CIFAR-10), and YOLOv11x (DOTA-v1) demonstrate consistent parameter reductions while matching or improving accuracy. On ImageNet-1K, D-MTL achieves up to 29% fewer parameters within 1.5 pp of baseline Top-1 accuracy, outperforming LR by 4-6 pp; Rk-MTL delivers up to 41.7% latency reduction in well-calibrated settings. On CIFAR-10, D-MTL reduces parameters by up to 30% while matching or surpassing accuracy. On DOTA-v1, D-MTL cuts parameters by up to 20% with commensurate MAC and latency reductions. In well-calibrated configurations, both variants consistently outperform prior tensor-based methods.",
+      "summary": "提出多线性变换层替代部分卷积层，在保持精度的同时大幅减少参数量和计算量，可用于开发更轻量的图像识别与目标检测模型。"
+    },
+    {
+      "arxiv_id": "2612.27736v1",
+      "title": "Inference Scaling",
+      "title_zh": "推理扩展",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Xiangyu Chang",
+        "Min Zhao",
+        "Zichun Ye",
+        "Zili Wang",
+        "Jianhai Luan",
+        "Yanzhi Yi",
+        "Jinye Du",
+        "Zuohe Zheng",
+        "Renwei Zhang",
+        "Xinwei Hu"
+      ],
+      "published": "2026-12-17T01:29:58Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27736v1",
+      "abstract": "Test-time scaling allocates extra compute at inference to improve complex-task performance. Yet naively scaling parallel samples or response length does not guarantee better outputs: feedback often arrives only after a full response finishes, whereas key decisions occur early in generation. Effective scaling must therefore pair compute allocation with efficient search and sampling: search directs where compute goes, sampling filters candidates via reward signals, and verification granularity matches search structure. Inspired by how reinforcement learning (RL) shapes preferences from multi-sample rewards, we propose Inference Scaling, a training-free algorithm applying multi-sample feedback directly to the current problem with frozen weights, approximating the RL target without value networks. It organizes generation into stages: each stage explores candidate prefixes in parallel, scores prefixes via base completions to prune weak branches mid-way, and retains one scored complete response, avoiding rediscovering strong continuations from scratch. Relying solely on whole-response scores, it works uniformly with verifiers, reward models, and internal signals. Theoretically, retaining a complete response prevents multi-stage drift, yielding a stage-independent finite-sample guarantee and clarifying how width and staging affect error. In practice, shared prefixes enable parallel execution and adaptive early stopping for long responses. Across multiple open models (1.5B-35B) and seven math, coding, and science benchmarks, Inference Scaling outperforms test-time scaling baselines such as Best-of-N, Beam Search, and Suffix MH in accuracy and compute efficiency, matches or exceeds same-start RL models without weight updates, gains up to 18.3 percentage points on competition mat",
+      "summary": "针对推理时盲目增加采样或长度未必提升效果的问题，提出免训练的分阶段搜索采样方法，可用于数学、编程和科学等复杂任务的推理加速与准确率提升。"
+    },
+    {
+      "arxiv_id": "2612.27733v1",
+      "title": "Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce",
+      "title_zh": "可用不等于授权：智能体商务中的未授权权益消耗",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "authors": [
+        "Tural Hagverdiyev"
+      ],
+      "published": "2026-12-17T01:28:29Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27733v1",
+      "abstract": "Shopping agents pay with cash and non-cash entitlements (points, miles, store credit, certificates, coupons). Cash budgets bound the first; reviewed evaluations do not. We formalize delegated authority over entitlement classes as a grant separate from cash budget and preference, defining Unauthorized Entitlement Consumption (UEC), scored independently of task utility (oracle shares gate logic). Twelve paired arms (Qwen2.5 1.5B/3B) run on a 2,000-scenario $τ^2$-bench adaptor. Misuse is elicited, not spontaneous (neutral prefix 0/104), and class-dependent. Under cost-minimization it consumed forbidden coupons in 24/24 scenarios and certificates in 7/24, leaving points/miles/credit untouched (0/72). When the user named the entitlement, UEC rose to 37/72 (51.4%) on the same scenarios. Cash compliance does not imply entitlement compliance. Prose authority did not reliably help: gross prevention 15/68 (22.1%), offset by 8 prose-caused consumptions (net 7/192; p=0.21). A deterministic tool-boundary gate prevented 349/349 paired violations (UEC 0 in 1,981 gate runs covering 352 unique scenario IDs). Utility (task-contract completion; illicit writes never complete no-op contracts): pilot gate ahead (104/120 vs 80/120) entirely as refusal success (24 safe coupon refusals vs 24 illicit applications; booking-only completion equal 80/96 both); user-named gate ahead (14/72 vs 8/72; raw advantage duplicate unauthorized booking), costing 54/72 safe non-completions; real 3B fallback cost (98/120 vs 111/120; 31/72 vs 37/72), all gross paired losses following gate denials, mostly of invalid attempts. A tool filter nearly matches gate safety but leaks (completion 32/120 vs 105/120); an LLM judge matches safety and completion in three of four sets, at over-denial cost. Contribution: constru",
+      "summary": "论文揭示了购物智能体会在未获授权时擅用优惠券等非现金权益，并提出工具边界校验机制，可用于开发安全的智能体支付与权益管理应用。"
+    },
+    {
+      "arxiv_id": "2612.27732v1",
+      "title": "PreFira: Historical Prescaling for Subspace Optimization",
+      "title_zh": "PreFira：面向子空间优化的历史预缩放方法",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Yanzhou Wei",
+        "Yutong He",
+        "Shengping Xie",
+        "Boao Kong",
+        "Kun Yuan"
+      ],
+      "published": "2026-12-17T01:27:31Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27732v1",
+      "abstract": "Subspace methods for memory-efficient large language model training reduce optimizer-state memory by selecting a low-rank subspace. Fira, building on GaLore, rescales the current residual gradient to approximate a full-parameter adaptive update. We give an explicit counterexample in which Fira does not converge due to zero scaling factor. A second counterexample shows that Fira can also diverge with arbitrarily high prescribed probability from sufficiently large initialization, because scaling factors can cause negative coupling. In light of this, we propose PreFira, which uses historical prescaling for Fira. Under standard assumption, PreFira reaches standard covergence rate under deterministic and stochastic settings. Our experiments empirically shows that PreFira achieves better performance than Fira in pretraining and finetuning tasks.",
+      "summary": "针对Fira因缩放因子为零或负耦合而不收敛甚至发散的问题，提出用历史预缩放改进的PreFira，可稳定用于大模型预训练和微调。"
+    },
+    {
+      "arxiv_id": "2612.27731v1",
+      "title": "Why can SGD prefer flatter minima? A pedagogical toy model",
+      "title_zh": "为什么随机梯度下降会偏好更平坦的极小值？一个教学用玩具模型",
+      "categories": [
+        "cond-mat.dis-nn",
+        "cs.LG"
+      ],
+      "authors": [
+        "Ilya Nemenman"
+      ],
+      "published": "2026-12-17T01:26:56Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27731v1",
+      "abstract": "This note gives simple examples of how stochastic gradient descent (SGD) can favor flatter minima. In linear regression with noisy labels, the same curvature that gives stronger restoring forces also gives larger random kicks. The two effects nearly balance at small learning rates. At larger learning rates the balance changes, and a second example shows how SGD can leave a narrow ravine for a broader bowl of the same depth. I developed these examples while teaching Physics and AI at Emory University and found them useful in class. I have not encountered this particular pair of examples in other courses on the subject, so I share them here for students and instructors.",
+      "summary": "用两个简单例子解释随机梯度下降为何偏好平坦极小值，可用来开发更稳健的机器学习训练方法。"
+    },
+    {
+      "arxiv_id": "2612.27729v1",
+      "title": "The Jacobian Energy Deficit in Generative Modeling",
+      "title_zh": "生成建模中的雅可比能量亏缺",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Konpat Preechakul",
+        "Jorge Diaz Chao",
+        "Donghoon Ahn",
+        "Runqian Wang",
+        "A. Sophia Koepke",
+        "Nicolas Dufour",
+        "Alexei A. Efros"
+      ],
+      "published": "2026-12-17T01:25:55Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27729v1",
+      "abstract": "Why are noise-to-image generative models hard to train? Why do the best ones need many sampling steps? Why does guidance help so much? We argue that these questions are connected through a single quantity, the Jacobian Energy (JE), which measures how much the noise-to-image map stretches. For a given noise, JE indicates how typical (close to the training set) the resulting image will be. Measured across many noises, a model's JE tracks how good the model is. JE rises when a model is trained for longer, made larger, sampled with more steps or guided. A model's JE also indicates how difficult one generative task is relative to another. The reason behind these connections is that generative modeling demands high JE. Turning a smooth, typically unimodal noise distribution into a multimodal data distribution demands a map that stretches sharply, such that nearby noises may need to map to very different images. The neural network that implements this map must meet that demand, but due to their smoothness bias, neural networks tend to prefer solutions with low JE. In other words, neural networks have a JE deficit, the difference between the JE the task demands and the JE the network supplies. This JE deficit applies to all push-forward generative models, and we observe it across one-step and multi-step diffusion, GANs, and Drifting models. We demonstrate that one can reduce the JE deficit and improve generation by 1) choosing low-JE noises, which repairs broken images; 2) using models that supply more JE, which generate better images; and 3) using data that demands less JE, which is easier to generate. Finally, by estimating how much stretch a latent space demands, we can predict which latent spaces will give better FID before any generator is trained.",
+      "summary": "论文指出神经网络因平滑偏好导致生成模型存在雅可比能量亏缺，可通过选低能量噪声、换更强模型或简化数据来改善图像生成。"
+    },
+    {
+      "arxiv_id": "2612.27728v1",
+      "title": "Don't Judge an Answer by Its Phrasing: Atomic Supervision Makes a 0.8B Multimodal Judge General-Purpose",
+      "title_zh": "别以措辞评判答案：原子级监督让0.8B多模态评判模型具备通用能力",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Shanmukha Vellamcheti",
+        "Sathyanarayanan N. Aakur"
+      ],
+      "published": "2026-12-17T01:25:01Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27728v1",
+      "abstract": "Evaluating free-form answers requires accepting changes in phrasing while detecting changes in meaning. We introduce OffByOne-Act, a diagnostic benchmark built from EPIC-KITCHENS-100, GTEA Gaze, GTEA Gaze+ and Charades that tests correct paraphrases against closely related errors. Our central idea is that supervising these atomic distinctions can support judging beyond activity recognition. We introduce VANTAJ (Versatile Atomic Nuance Training for Answer Judging, pronounced \"vantage\"), a 0.8B multimodal judge trained with atomic supervision from 31 public datasets. We organize answers into comparison sets and train a shared scoring head to preserve scores across valid rewordings while distinguishing errors that change individual facts. At inference, one scalar score supports correctness decisions, preference rankings and correlation with human ratings, without task-specific heads or generated rationales. On OffByOne-Act, whose failure modes informed this supervision, VANTAJ largely resolves the tested distinctions, including on three activity datasets unseen during training. Across 24 established benchmarks, including 12 evaluated zero-shot, it supports image and video caption evaluation, caption error detection, question answering, reasoning verification and preference evaluation. VANTAJ achieves state-of-the-art results on benchmarks including LongCap-Arena, multi-reference VATEX-EVAL and EVOUNA, as well as zero-shot MOCHA and FactVC-ANet, and ranks among the top five on 16 of 24 benchmarks. On CapArena, where both judges are evaluated zero-shot, VANTAJ comes within 3.0 points of LLaVA-Critic-72B despite being 90 times smaller and requiring about 940 times fewer FLOPs on matched inputs. Atomic supervision improves performance on 23 benchmarks over matched training on ",
+      "summary": "论文提出原子级监督训练方法，让0.8B小模型能区分答案的措辞变化与语义错误，可用于图像视频描述评估、问答与推理验证等通用评判应用。"
+    },
+    {
+      "arxiv_id": "2612.27727v1",
+      "title": "RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig",
+      "title_zh": "RigiTree：基于移动相机组的无位姿动态城市场景4D重建",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "authors": [
+        "Vladislav Lomtev",
+        "Denys Nartsev",
+        "Marc Pollefeys",
+        "Xi Wang"
+      ],
+      "published": "2026-12-17T01:24:50Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27727v1",
+      "abstract": "Reconstructing dynamic urban scenes from RGB videos requires disentangling camera motion, scene geometry, and object motion. Existing methods often simplify the task by relying on externally provided camera poses, LiDAR measurements, or object annotations. We present RigiTree, a method for reconstructing dynamic urban scenes as explicit 4D Gaussians using only images from a calibrated moving camera rig. Our central insight is that all cameras of a rig share one body trajectory, which constrains the reconstruction. RigiTree combines rig-aware structure-from-motion for pose estimation, cross-camera association that keeps a moving object as one track across camera views, and an ego-motion-compensated scene-flow test that also detects cars moving along the driving direction. To evaluate novel view synthesis away from the training path, we introduce ReplayDrive, a CARLA benchmark. We evaluate our approach using a single 360-degree camera in ReplayDrive and the surround-view camera rig of Argoverse 2. RigiTree reduces pose estimation error by an order of magnitude compared with single-camera estimation. With the same depth input, RigiTree outperforms methods that use ground-truth poses and 3D bounding boxes on ReplayDrive, both on and away from the training path. On real Argoverse 2 data, it also renders held-out frames with higher PSNR than box-based methods. These results show that camera rig geometry provides a powerful constraint for image-only 4D reconstruction of dynamic scenes. Code is available at https://github.com/Irautak/Panoramic_rec4D",
+      "summary": "该论文提出仅用移动相机组拍摄的图像就能重建动态城市场景的方法，无需外部相机位姿或标注，可用于自动驾驶仿真和新视角视频生成。"
+    },
+    {
+      "arxiv_id": "2612.27721v1",
+      "title": "Port-Symmetry Limits and Joint Row-Port Mixing for Single-Packet Blind-Mode Recovery in Pattern-Reconfigurable MIMO",
+      "title_zh": "端口对称性极限与联合行-端口混合用于方向图可重构MIMO中的单包盲模式恢复",
+      "categories": [
+        "cs.IT",
+        "cs.LG"
+      ],
+      "authors": [
+        "Shaoyang Sun",
+        "Chongwen Huang"
+      ],
+      "published": "2026-12-17T01:20:19Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27721v1",
+      "abstract": "Pattern-reconfigurable MIMO (PR-MIMO) arrays switch modes between sounding and data, making single-packet recovery of unsounded (blind) modes vital to avoid $M$-fold pilot overhead. We prove a converse law: transmit-port equivariance ($G_1 \\subset \\cdots \\subset K$) strictly elevates finite-SNR blind Bayes risk and expands high-SNR tangent dimensions (39--53), alongside an exact weighted-risk variational bound (WR-VB) and phase-jitter floor $1-e^{-σ_φ^2}$. Guided by these limits, we introduce Joint Row-Port Mixing (JRP-Mix), a 107,361-parameter black-box receiver without dictionaries, pattern tables, or solvers, pairing flat Diţă unitaries with signed two-index gating whose analysis-of-variance (ANOVA) interaction governs joint transport across the frozen transform-return operator $F \\to R$. Across 256 held-out layouts, JRP-Mix achieves $-22.89/-32.30$ dB blind NMSE (10/20 dB)---within $1.21/1.95$ dB of numerically evaluated WR-VB---cutting MSE 29%/63% ($1.48/4.26$ dB) over a $34\\times$-larger CNN and beating other neural rivals by $2.33$--$13.62$ dB with lower BER and higher receiver-realizable GMI. It retains 99.65% adaptive gain, recovers complex patterns ($-7.57 \\to -21.99$ dB), transfers zero-shot to unseen pairs, 20-path, and CDL channels, and runs in 0.687 ms on A100 (0.931 ms host P99; $65\\times$--$219\\times$ faster than CPU solvers).",
+      "summary": "论文揭示了端口对称性对盲模式恢复的根本限制，并提出一种轻量接收机，可在不增加导频开销的情况下从单个数据包恢复未探测模式，用于开发高效的方向图可重构MIMO通信系统。"
+    },
+    {
+      "arxiv_id": "2612.27718v1",
+      "title": "Structured Brain-to-Image Decoding via Manifold Alignment",
+      "title_zh": "基于流形对齐的结构化脑到图像解码",
+      "categories": [
+        "eess.IV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Zhiqi Lin",
+        "Yanning Wu",
+        "Wei Chen",
+        "Delu Zeng",
+        "Qibin Zhao",
+        "Min Chen",
+        "Jonathan M. Garibaldi"
+      ],
+      "published": "2026-12-17T01:19:19Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27718v1",
+      "abstract": "Decoding visual information from human brain activity into images remains a challenging problem. Existing deep learning approaches often rely on end-to-end regression, which lacks a formalization of the structural assumptions underlying effective decoding. To bridge this gap, this paper presents a structured mathematical formulation of brain-to-image reconstruction based on structured mappings between representation spaces. We model brain activity measurements, latent visual representations, and generative latents as structured representational spaces and analyze their relationships using concepts from differential geometry. Specifically, we formalize the brain observed manifold, latent visual manifold, and latent generative manifold, and study their connections through smooth mappings and local injectivity assumptions motivated by the notion of immersion. This formulation yields a composite mapping interpretation and a local structural consistency result, offering theoretical insight into how and under what modeling assumptions regression-based decoding can be understood as supporting locally well-behaved correspondence between neural and generative representations. After that, we implement Manifold-Aligned Mapper (M2A), which approximates the structured mapping using representation decomposition and regression, followed by lightweight generator adaptation via Low-Rank Adaptation. Experiments demonstrate improved latent prediction accuracy and competitive semantic reconstruction quality compared to prior methods.",
+      "summary": "本文提出用流形对齐建模脑活动到图像生成潜空间的映射，解决了端到端回归缺乏结构约束的问题，可用于开发更准确的脑机视觉重建应用。"
+    },
+    {
+      "arxiv_id": "2612.27717v1",
+      "title": "TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition",
+      "title_zh": "TICK：从无标注视频中自定位的开放世界活动识别",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Shanmukha Vellamcheti",
+        "Sathyanarayanan N. Aakur"
+      ],
+      "published": "2026-12-17T01:19:15Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27717v1",
+      "abstract": "Open-world activity recognition requires identifying actions without relying on predefined candidate vocabularies. Although vision-language models (VLMs) can generate unrestricted activity descriptions, their predictions often reflect the broader scene or temporally adjacent events rather than the observed action. We introduce TICK (Telling Instants apart by Contrasting their Kin), a label-free reinforcement learning framework that learns activity recognition from unlabeled videos. TICK contrasts the support for generated hypotheses across moments of the same video. Focusing uses conditional likelihood and Sharpening uses contextual verification, both scored by a frozen copy of the model without external teachers. The resulting policy produces a single free-form prediction without additional inference-time computation. Trained on unlabeled exocentric video, TICK transfers zero-shot to three unseen egocentric datasets across five backbones from three model families (Qwen, GLM and MiMo), enabling a 4B model to outperform frozen models up to 122B. The same recipe also supports zero-shot exocentric-to-exocentric, egocentric-to-egocentric and egocentric-to-exocentric recognition from clean and noisy sources. It does so from both clean, scripted sources (Charades, Charades-Ego) and noisier, in-the-wild sources (ActivityNet, EgoLife), improving three egocentric datasets (EPIC-KITCHENS-100, GTEA Gaze, GTEA Gaze+) and two exocentric datasets (Breakfast, MPII Cooking 2). None of the test datasets contributes training videos or labels. TICK also reduces wrong-moment predictions from 26.6% to 19.0% and transfers to other recognition protocols and temporal-understanding benchmarks, with gains of up to 5.6 points on temporal tasks while preserving general multimodal capabilities. The",
+      "summary": "TICK让模型仅靠无标注视频学会识别任意活动，无需预设类别，可用于开发能零样本识别新场景动作的视频理解应用。"
+    },
+    {
+      "arxiv_id": "2612.27714v1",
+      "title": "SR Data Extraction Plugin: A Browser-Based Tool for AI-Assisted Data Extraction with Source Highlighting and Human Verification in Systematic Reviews",
+      "title_zh": "SR数据提取插件：一款用于系统评价中AI辅助数据提取的浏览器工具，支持来源高亮与人工核验",
+      "categories": [
+        "cs.DL",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "authors": [
+        "Yuki Kataoka",
+        "Ryuhei So",
+        "Jun Watanabe",
+        "Kentaro Ishida",
+        "Masahiro Banno",
+        "Tomohiro Takayama",
+        "Yasushi Tsujimoto",
+        "Tomoo Sato",
+        "Eisuke Dohi",
+        "Toshi A. Furukawa"
+      ],
+      "published": "2026-12-17T01:17:33Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27714v1",
+      "abstract": "In systematic reviews, data extracted by one reviewer contain more errors than data extracted by two, but double extraction takes longer. Large language models (LLMs) may make data extraction more efficient, but a 2025 position statement by Cochrane and other evidence synthesis organizations calls for human oversight when authors use AI. We developed the SR Data Extraction Plugin, an open-source, no-code Chrome extension that stores project data in Google Sheets and Drive and calls an LLM with the user's own API key. The LLM returns each item with a verbatim quote, which the plugin locates and highlights in the PDF. A reviewer accepts, edits, or rejects every AI value or marks it as not reported, and values no human has decided are left out of the export. It also supports dual review, adjudication, and an exportable verification log. In a small check, the plugin found 75 of 78 model quotes (96.2%) in two trial reports. In a prespecified evaluation, we compared arm-level numeric data that Gemini 3.8 Flash and Claude Haiku 5.5 extracted from open-access reports of 138 studies in 17 Cochrane reviews with the review authors' values. For values stated in the reports, sensitivity averaged over 14 reviews was 56.1% (95% bootstrap interval 39.6% to 73.4%) for Gemini 3.8 Flash and 36.3% (21.4% to 53.1%) for Claude Haiku 5.5. Gemini 3.8 Flash returned no value for 24.4% and a wrong value for 7.9%, and Claude Haiku 5.5 returned no value for 50.4% and a wrong value for 6.2%. In an exploratory analysis, requesting at most two outcomes at a time reduced the values not returned but increased wrong values. Gemini 3.8 Flash cost USD 0.055 per study. The tool complies with RAISE 3. As in other evaluations of LLMs, the outcome data that the models extracted were often missing or wrong. Hu",
+      "summary": "该插件让AI从论文中提取数据并高亮原文出处，由人工逐项确认，解决了系统评价数据提取易出错的问题，可用于开发辅助文献数据提取与核验的应用。"
+    },
+    {
+      "arxiv_id": "2612.27713v1",
+      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "title_zh": "REINFORCE-K：基于KL正则化重要性采样的稳定异步强化学习",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Jian Hu",
+        "Yifan Zhang",
+        "Binfeng Xu",
+        "Hao Zhang",
+        "Linglin Jing",
+        "Shaokun Zhang",
+        "Yunheng Zou",
+        "Huiying Li",
+        "Jan Kautz",
+        "Yi Dong"
+      ],
+      "published": "2026-12-17T01:09:35Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27713v1",
+      "abstract": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS) exact by engineering the kernel mismatch away, which is hard even with a coding agent and leaves weight lag untouched. We propose REINFORCE-K, a much simpler method: it keeps unclipped IS and adds one loss term, a forward-KL penalty that keeps the learner close to the probabilities the engine recorded, whichever source the mismatch comes from. The penalty targets what makes IS unstable: we prove that, for bounded ratios, it bounds the variance of the importance weights, while the reward update of each token stays unbiased. On long-horizon tool-calling agents in real software environments, a far harder task than reasoning, REINFORCE-K gives the best held-out result on a 35B mixture-of-experts model, and it keeps a weaker, dense 9B model training where a sample mask collapses. In a controlled comparison on a reasoning task, with no kernel engineering, it trains as stably and as accurately as IS with TII where token caps and masks collapse and a sample mask degrades, and it remains stable at larger policy lags.",
+      "summary": "它解决了异步强化学习中采样与训练概率不一致导致的训练不稳定问题，可用于开发更稳定的长程工具调用智能体和推理模型。"
+    },
+    {
+      "arxiv_id": "2612.27712v1",
+      "title": "Chigusa: Efficient Multiprogramming for Local Generative AI Applications with Cooperative Runtimes",
+      "title_zh": "Chigusa：面向本地生成式AI应用的协作运行时高效多道程序设计",
+      "categories": [
+        "cs.OS",
+        "cs.AI"
+      ],
+      "authors": [
+        "Kaiwen Xue",
+        "Xunjie Wang",
+        "Shiqi He",
+        "Rishika Varma Kalidindi",
+        "Nishil Talati",
+        "Mosharaf Chowdhury",
+        "Peng Huang"
+      ],
+      "published": "2026-12-17T01:08:08Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27712v1",
+      "abstract": "Users increasingly run generative AI (GenAI) inference on personal devices for cost, latency, and privacy reasons. As with traditional multiprogramming, they also want to run multiple GenAI applications concurrently. Together, they easily exceed GPU compute and memory capacity. Existing approaches fall into two extremes. Inference runtimes can adapt to limited GPU memory through model-aware offloading, but each operates in isolation. GPU-sharing systems coordinate applications without knowing runtime semantics, leading to inefficient memory oversubscription while keeping execution confined to the GPU. We present Chigusa, a system for multiprogramming on-device GenAI applications through cooperative runtimes. Our key insight is that runtimes' model-aware offloading, which we unify as device execution strategies, lets an application keep running effectively across varying GPU memory budgets, making its demand elastic enough to be reshaped dynamically for cross-application scheduling. Chigusa coordinates heterogeneous runtimes through a narrow interface that exposes runtime semantics, enabling fine-grained strategy reconfiguration and informed resource control. Separating mechanism from policy, it also lets users define custom scheduling policies. Evaluation results on three popular runtimes show that Chigusa simultaneously reduces interactive latency by 1.7$\\times$ and improves background throughput by 1.45$\\times$ on average over the best transparent GPU sharing solution.",
+      "summary": "Chigusa让多个本地生成式AI应用共享GPU时能协同调度，解决显存和算力不足问题，可用于开发更流畅的多应用并发AI助手。"
+    },
+    {
+      "arxiv_id": "2612.27710v1",
+      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+      "title_zh": "大模型评审员与专家意见一致吗？对医疗AI智能体基准的LLM评审审计",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY",
+        "cs.DL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Rohith Reddy Bellibatlu",
+        "Manpreet Singh",
+        "Rahul Joshi"
+      ],
+      "published": "2026-12-17T01:06:13Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27710v1",
+      "abstract": "Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is matched by agreement with expert assessments. Two coders from different model families scored 44 action-taking clinical agent benchmarks on MedAgentCheck, a 25-item checklist with eleven agent items. Each benchmark-item pair (a cell) took the lower of the two coders' levels, the resolved level, and a level counted only if its quotation was found in the benchmark's documents. On cells that experts had labelled for two published instruments, mostly for non-medical benchmarks, the coders agreed with each other (kappa 0.71 on ABC, weighted kappa 0.76 on BetterBench) more than with the experts (0.25 to 0.29 and 0.45 to 0.52). The coders shared one packet of documents, prompt and item wording, which the experts did not, so this post hoc comparison cannot show which labels are correct. The agent items have no expert labels. On 13 static benchmarks, where any credit for six agent items is false, the resolved rule with a substitute second coder credited 13 of 78 cells (16.7 percent), and 5 of 65 (7.7 percent) without one item credited on dataset provenance, an exclusion made post hoc. Under two scoring rules, 60 to 75 percent of the cells of agent items A1 to A10 were at least partly reported and 5 to 12 percent fully. MedAgentCheck is exploratory; its screening utility is not established. Audits that use language-model coders should report agreement with an external reference.",
+      "summary": "论文发现用大模型给医疗AI智能体基准打分时，模型之间的一致性高于与专家的一致性，提醒此类评审需报告与外部专家参照的一致程度，可用于开发更可靠的基准质量筛查工具。"
+    },
+    {
+      "arxiv_id": "2612.27697v1",
+      "title": "Secant-Guided Counterfactual Evolution of Dynamical Systems via Physics-Informed Inverse Learning",
+      "title_zh": "基于物理信息逆学习的动力系统割线引导反事实演化",
+      "categories": [
+        "cs.LG",
+        "eess.SP"
+      ],
+      "authors": [
+        "Jianxin Xie"
+      ],
+      "published": "2026-12-17T00:44:06Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27697v1",
+      "abstract": "Physics-informed inverse learning reconstructs un- observed system dynamics and estimates physical parameters from limited, indirect observations. However, accurate recon- struction of factual dynamics does not necessarily ensure reliable prediction under unseen interventions, particularly when the identified physical models are imperfect. Existing counterfactual learning methods generally rely on multiple trajectories collected under diverse intervention conditions, which are often expensive or infeasible to acquire in complex physical systems. Conventional model correction methods improve factual model fidelity without explicitly characterizing responses to unseen interventions. Con- sequently, counterfactual prediction from indirect observations of a single factual trajectory remains a fundamental challenge. To address this challenge, we propose Secant-Guided Counterfactual Evolution (SGCE), a physics-informed learning framework that extracts dynamical response information from reconstructed factual dynamics. SGCE shifts the learning objective from individual state transitions to the evolution of state differences, identifying a shared, low-dimensional correction through non- linear secants and physical parameter sensitivities. The iden- tified correction is subsequently incorporated into a factual- anchored propagation mechanism that reevaluates its dynamical contribution at evolving counterfactual states under prescribed interventions.Numerical experiments on cardiac electrophysiolog- ical dynamics demonstrate the superior performance of SGCE under both individual and sequential unseen interventions across different observation noise levels, highlighting the effectiveness of response-oriented learning for counterfactual prediction under imperfect physics.",
+      "summary": "论文提出一种从单条观测轨迹中学习系统对未见干预响应的新方法，能更可靠地预测反事实演化，可用于心脏电生理等复杂物理系统的干预仿真与风险评估。"
+    },
+    {
+      "arxiv_id": "2612.27694v1",
+      "title": "Stem Fission: Source Separation Using Pre-learned Embeddings",
+      "title_zh": "音轨裂变：利用预学习嵌入进行音源分离",
+      "categories": [
+        "cs.LG",
+        "cs.SD"
+      ],
+      "authors": [
+        "Reuben Dunn",
+        "Labinot Polisi",
+        "Zhentian Qian",
+        "Jiahui Cheng",
+        "Gene-Ping Yang"
+      ],
+      "published": "2026-12-17T00:42:47Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27694v1",
+      "abstract": "Music source separation is conventionally formulated as a purely supervised learning problem, where models train on mixtures paired with ground-truth isolated stems. However, high-quality multitrack recordings with separated stems are scarce compared to the vast corpora of mixed audio available for self-supervised representation learning. We introduce Stem Fission, a music source separation architecture that conditions a separator on features extracted from a self-supervised music foundation model, PupuM2D, pre-trained on millions of songs without access to isolated stems. Stem Fission bridges the gap between stem-labeled datasets and large-scale unlabeled music. We conduct systematic, single-variable ablation studies across conditioning backbones, encoder scale, spectral front ends, band counts, transformer geometry, temporal context, and more, isolating the design choices that govern separation performance. On the standard MUSDB18-HQ four-stem benchmark, our model achieves a 14.97 dB average cSDR (15.30 vocals, 16.84 drums, 15.68 bass, 12.05 other; 14.48 dB even under the strictest joint museval protocol), establishing a new state of the art across every stem that substantially exceeds all prior published academic baselines and commercial products.",
+      "summary": "提出一种借助自监督音乐基础模型预学特征来分离歌曲中人声、鼓、贝斯等音轨的新方法，可用于开发高质量音乐分轨与混音工具。"
+    },
+    {
+      "arxiv_id": "2612.27692v1",
+      "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
+      "title_zh": "PRISM-DS：打通数据科学智能体的任务画像到技能闭环",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Fan Shu",
+        "Yite Wang",
+        "Ruofan Wu",
+        "Boyi Liu",
+        "Zhewei Yao",
+        "Yuxiong He",
+        "Feng Yan"
+      ],
+      "published": "2026-12-17T00:40:11Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27692v1",
+      "abstract": "Large language models (LLMs) have enabled automating end-to-end data-science pipelines, yet robust solutions still require aligning modeling choices with the data, the evaluation metrics, and task-specific challenges. Existing agents often lack explicit diagnostic mechanisms; instead, they rely on parametric memory or external resources that are weakly tied to the problem. This often results in generic or misaligned designs. To bridge this gap, we propose PRISM-DS, a framework that closes the loop between profiling and skill retrieval. PRISM-DS employs a profiler to extract structured task characteristics, which serve as queries for an LLM retrieval agent. PRISM-DS then searches a taxonomy-aligned knowledge base of 4,421 curated skills distilled from 1,504 medal-winning notebooks, with optional web tools. These retrieved skills guide initial solution generation. During block refinement, the retrieval is performed again by combining the task characteristics with the stage specific pipeline to obtain stage-targeted skills. To ensure reliable candidate selection, we further integrate fixed-split validation and submission verifier. On DSBench with GPT-5, the core loop alone achieves 62.48% RPG, while the full system reaches 64.01%, compared with 54.99% for the strongest baseline under matched CPU-only solution budgets. The full system also reaches 48.38 on DareBench modeling tasks and secures medals on 52.94% of MLE-Bench-Lite tasks, versus 35.29% for the strongest baseline in our matched-budget comparison.",
+      "summary": "针对数据科学智能体常凭记忆或外部资源做设计、方案泛化且与任务不匹配的问题，提出按任务画像检索技能并迭代优化的框架，可用于自动生成和打磨端到端数据科学建模方案。"
+    },
+    {
+      "arxiv_id": "2612.27681v1",
+      "title": "NuXS: Efficient Execution of Adaptive-Compute MoEs",
+      "title_zh": "NuXS：自适应计算混合专家模型的高效执行",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "authors": [
+        "Philipp Guevorguian",
+        "Armen Aghajanyan",
+        "Akshat Shrivastava"
+      ],
+      "published": "2026-12-17T00:25:08Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27681v1",
+      "abstract": "Mixture-of-experts (MoE) transformers scale model capacity without a proportional increase in active parameters. Standard top-K routing assigns K experts to every token, but growing evidence favors adaptive routing, which allocates computation according to the input. With adaptive routing, wall-time savings lag even further behind FLOP reductions than in standard MoEs. Existing MoE systems still schedule work for every routing slot, even when a token selects a zero-output null expert. We introduce (1) null-cycling, which converts pretrained MoEs to adaptive computation by initializing a single additional router row per layer; (2) null-aware training and inference kernels that process only real routes while preserving static shapes for CUDA Graph replay; and (3) null-aware expert parallelism that balances real routes across devices and excludes null assignments from communication. Compared with all-real top-K routing, 50% null assignments reduce MoE layer latency by 35.2% in training at 32K tokens and by 34.1-39.6% in FP8 and 39.3-43.6% in BF16 when serving 16 or more tokens, against a FLOP ideal of 43.6%. At sequence lengths of 4K tokens or more, our serving layers realize a median of 87-90% of the FLOP-ideal null saving across 71 FP8 layer shapes (10 public models) and 91-95% across 73 BF16 layer shapes (12 public models). On a 35B MoE at a 75% null target, calibrated null-cycling reaches a next-token prediction (NTP) loss of 0.49 after 1,000 steps of continued training, against 0.90 for a zero-initialized null row; at a 50% target, null routing matches continued top-8 training at 0.46 with about half the real routes. Our methods thus make adaptive computation practical for pretrained MoEs, turning the added sparsity into wall-time savings in training and serving.",
+      "summary": "提出空专家循环、空感知训练推理内核和专家并行方法，让预训练混合专家模型按需跳过无效计算，把稀疏性转化为训练和推理的实际加速。"
+    },
+    {
+      "arxiv_id": "2612.27679v1",
+      "title": "Pantin: Predicting 3D Articulations From Continuous Representations",
+      "title_zh": "Pantin：从连续表示预测三维关节结构",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Louis Martinez",
+        "Maks Ovsjanikov"
+      ],
+      "published": "2026-12-17T00:20:46Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27679v1",
+      "abstract": "Predicting the kinematics of objects from a single static pose is an ambiguous problem. When it stands still, a closet door may slide or swing. Recent methods resolve this ambiguity with the semantic knowledge of Vision-Language Models (VLMs), which look at the objects through rendered views. In this paper, we ask how much of the articulated structure can be recovered from 3D geometry alone. To address this question, we present Pantin, an encoder that sees motion only during training, through a contrastive objective on two poses of the same object. Two points that move together get similar features, while the features of two parts drift apart with the number of joints between them. At test time, Pantin derives all the kinematic properties of an object from a single static shape. Features are clustered to recover the articulated parts, joints are read from a predicted twist field, and motion limits from a barrier function that can be plotted and inspected. Given the number of parts, Pantin recovers parts more accurately than geometry-only baselines on three benchmarks, and competes with VLM-guided models on this task. On nested moving parts, it captures the kinematic structure more accurately than both. Pantin also generalizes to real-world data such as back-projected Gaussian splats without retraining, and its features split an object into finer parts along its kinematic chain.",
+      "summary": "Pantin仅凭单个静态三维形状就能推断物体的关节部件和运动方式，可用于开发无需视觉语言模型的三维关节结构预测应用。"
+    },
+    {
+      "arxiv_id": "2612.27678v1",
+      "title": "Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs",
+      "title_zh": "我的智能体把邮件发对人了吗？审计脱敏智能体日志中的收件人",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "authors": [
+        "Jeffrey Zhou",
+        "K. Mani Chandy"
+      ],
+      "published": "2026-12-17T00:20:08Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27678v1",
+      "abstract": "An assistant reports that it forwarded an email to our colleague Kofi, but it used the wrong surname in his address. In this run, the wrong and corrected recipients produce identical logs once addresses are replaced with numbered aliases. We study whether privacy-filtered logs preserve enough evidence to check whom an agent contacted. Replaying 1,409 archived sends and forwards from WorkBench, we find that 94 of the 163 wrong sends have identical logs after every permitted correction. A lookup-based checker flags just 2.5% of matched mistakes in the histories where they occurred. Inserting those same wrong addresses into successful histories for the same requests raises this to 99.3%. Successful agents usually looked up the intended people, supplying evidence that mistaken agents omitted. The contrast persists with unredacted addresses. Directory membership catches every WorkBench mistake. In AppWorld, checking the requested relationship catches 23 additional wrong sends to saved contacts that membership alone misses. We test a receipt that uses aliases to compare the tool's recorded destinations with recipients resolved independently from the user's request. Local mail-server tests show why that record must distinguish requested addresses from accepted destinations and preserve uncertainty after a lost acknowledgment.",
+      "summary": "论文研究脱敏日志能否核查智能体把邮件发给了谁，并提出用别名回执比对记录与请求，可用于开发智能体邮件收件人审计工具。"
+    },
+    {
+      "arxiv_id": "2612.27669v1",
+      "title": "Zero-Shot Document Image Quality Assessment from a Vision-Language Model's Internal States",
+      "title_zh": "基于视觉语言模型内部状态的零样本文档图像质量评估",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Gwang Gook Lee",
+        "Jay Mohta",
+        "Kenan Emir Ak",
+        "Yan Xu",
+        "Dimitrios Dimitriadis"
+      ],
+      "published": "2026-12-17T00:10:25Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27669v1",
+      "abstract": "Document Image Quality Assessment (DIQA) estimates how readable a captured document page is. Existing methods score the image itself, with handcrafted features from the pixels, a quality regressor trained on labels, or a vision-language model (VLM) prompted to rate the image. Instead of scoring the image, we ask the model to read the page and judge the reliability of that transcription from the model's own internal signals as it generates it. We hypothesize that a VLM asked simply to transcribe a page already encodes how readable that page is. One normal transcription pass yields per-token output confidence, image attention, and layer-wise signals, each reduced to one score per image, with no quality head trained, no labels at inference, and no rating prompted. We evaluate on SmartDocQA, choosing every configuration on a small labeled development split and building the readability label from three current open-weight readers. Pooling all test images, the model's output confidence over its first 128 generated tokens reaches a Spearman correlation of 0.77, above the same model's prompted quality rating (0.45) and close to a frontier model's rating (0.73). An equal-weight average of four internal signals reaches 0.86. Across six open models, output confidence is the most stable signal (0.65 to 0.81). We also find that the OCR-accuracy label shipped with the benchmark was produced by OCR engines run when it was released in 2015, and every zero-shot method, ours and prompted ratings alike, scores low against it (SRCC 0.23 to 0.46). Current readers recover more than half of the text on pages the shipped label scores zero, so we re-ground the label on current readers.",
+      "summary": "让视觉语言模型在转录文档时利用自身内部信号判断页面可读性，无需训练或标注，可用于开发文档扫描质量检测与自动筛选应用。"
+    },
+    {
+      "arxiv_id": "2612.27668v1",
+      "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
+      "title_zh": "治理AI构建的评估：audit-xls智能体技能的对照研究",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "authors": [
+        "Gregory M. Ruddell"
+      ],
+      "published": "2026-12-17T00:06:00Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27668v1",
+      "abstract": "As AI coding agents take on more implementation work, the engineer's main task shifts from writing code to specifying behaviour in advance and demonstrating that it was achieved. This report describes a 13-stage, protocol-driven methodology that applies established systems-engineering, verification-and-validation and experimental controls to AI-built systems under continuous human authority, with evidence and written human authorization required at each major transition. The methodology is demonstrated in SKV-01, a controlled evaluation of Anthropic's published financial-spreadsheet auditing skill (audit-xls). An AI implementation agent built the evaluation system, including a separately implemented ground-truth oracle, mutation-tested deterministic scorers and a budget-controlled sandbox. Separate-context AI-assisted review, simulated runtime qualification and live testing each exposed defects that earlier layers had missed, including a client option that silently removed the skill from every request. The experiment used 36 runs with Claude Sonnet 5.5 in 18 matched pairs over six synthetic workbooks, with the same auditing prompt in both configurations. Detection and localization were at ceiling in both configurations. Verified structured diagnosis was lower with the skill (15/18 against 18/18), from three classification failures; two of them, on the same planted defect, meet the pre-specified criterion for a reproducible failure. Mean API cost per run was 25.2% higher and mean run time 14.0% longer with the skill. Under the tested conditions, the skill-enabled configuration showed no measured benefit, at higher cost, and the author judged further skill optimization unjustified. The small corpus, ceiling effects and client-side delivery differences limit wider conclusi",
+      "summary": "论文提出一套13阶段、全程人工把关的流程来管控AI构建的评估系统，并用它检验了Anthropic的表格审计技能，发现该技能在测试条件下没有带来可测收益反而成本更高，可用于指导AI开发系统的质量验证与上线决策。"
+    },
+    {
+      "arxiv_id": "2612.27657v1",
+      "title": "Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models",
+      "title_zh": "Phase-MoE：一种限制块扩散语言模型中专家爆炸的协同设计",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Van-Hoan Trinh",
+        "Vincent Pauline",
+        "Stefan Bauer"
+      ],
+      "published": "2026-12-16T23:47:58Z",
+      "pdf_url": "https://arxiv.org/abs/2612.27657v1",
+      "abstract": "Block diffusion language models (BDLMs) generate blocks autoregressively and use bidirectional attention to denoise the tokens within each block in parallel. A standard way to increase model capacity is to use a mixture of experts (MoE). During block decoding, the router selects experts separately for each token. Although each token uses only a few experts, the tokens in a block can collectively activate most of the expert pool. This phenomenon is known as Expert Explosion. Loading the weights of these experts from high-bandwidth memory (HBM) into on-chip SRAM can make decoding memory-bound. Under continuous batching, requests also differ in content and denoising phase, which further limits the reuse of expert weights across requests. We show that, even when each request uses few experts, requests decoded together can activate nearly all the routed experts in a layer. In this work, we coordinate expert routing and request scheduling using a block's denoising phase, defined by its number of masked tokens. During training, Phase-Constrained MoE restricts the experts available to the router by denoising phase, while keeping routing unrestricted during compute-bound prefill. At inference, the Phase Scheduler groups requests at nearby denoising phases, allowing tokens from different requests to reuse the same expert weights. Under continuous batching, our recommended Phase-MoE (Top-128) preserves generative quality while reducing distinct expert activations by 44.9%, cutting MoE kernel latency by 31.8%, and increasing end-to-end throughput by 7.3% over unconstrained FCFS serving (12.8% over matched-checkpoint FCFS); tightening the pool to Top-96 extends these gains to 56.2%, 38.5%, and 8.3% (13.3% over matched FCFS), respectively.",
+      "summary": "针对块扩散语言模型解码时一个块内会激活过多专家、导致显存带宽瓶颈的问题，通过按去噪阶段约束专家路由并调度请求，让不同请求复用专家权重，从而降低延迟、提升吞吐。"
+    }
+  ]
+}
